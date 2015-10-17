@@ -1,14 +1,36 @@
-![](http://res.cloudinary.com/champs/image/upload/v1445119776/tbsa_banner.png)
+> **Disclaimer:** This technical report hosted on GitHub Wiki is for a series of educational projects for CS373: Software Engineering at the University of Texas at Austin with [Professor Glenn Downing](https://github.com/gpdowning) in Fall 2015. Our goal was to "create a Web app hosted on Rackspace that emulates IMDB to track something" [(source)](https://www.cs.utexas.edu/users/downing/cs373/projects/IDB1.html). 
 
-#TBSA
-James Sweetman, Clint Burgos, Hanah Luong, Kevin Lin, Jeffrey Li
+### The Web Applicaiton:
+* [TBSA](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-#Introduction
+### The Team:
+* [James Sweetman](https://github.com/Sweetman)
+* [Kevin Lin](https://github.com/kevin-lin)
+* [Jeffrey Li](https://github.com/lijeffreytli)
+* [Hanah Luong](https://github.com/hearthanah)
+* [Clint Burgos](https://github.com/clintburgos) 
 
-#Design
-
-#Tests
-
-#Other
-#What is TBSA?
-In a financially driven society, companies, individuals and investors are constantly looking for the next big startup, whether it’s to work at or to invest in. However, the biggest issue here lies in the inability to know or distinguish the success of a particular startup simply based on a set of relatively generic set of static data such as the founded date, number of employees, headquarters, description, etc. Therefore, the goal of our web application serves as a means of projecting the components of startups in relation to other startups and investors by analyzing the success of a startup in relation to the amount of funding along with the number of investors and individual investors. This provides a means for startups to analyze their competition by selectively sorting startup data based on category (e.g. Enterprise Software, SaaS, IaaS..) as well as for investors to analyze the best startups to invest in.
+### Tools Used:
+* API:
+    * [Apiary](https://apiary.io/)
+* Collaboration:
+    * [Slack](https://slack.com/)
+    * [Github](https://github.com/)
+* Database:
+    * [SQLite](https://www.sqlite.org/)
+    * [PostgreSQL](http://www.postgresql.org/)
+* Frontend:
+    * [Adobe Photoshop CS5](http://www.adobe.com/products/photoshop.html)
+    * [AngularJS](https://angularjs.org/)
+    * [Bootstrap](http://getbootstrap.com/)
+    * [Django](https://www.djangoproject.com/)
+    * [jQuery](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=jquery)
+* Modeling:
+    * [Oracle SQL Developer Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html)
+    * [yUML](http://yuml.me/)
+    * [Creately Use Case Diagram](http://creately.com/diagram-type/use-case)
+* Server & Hosting:
+    * [Namecheap](https://nc.me/)
+    * [Rackspace](http://www.rackspace.com/)
+* Testing
+    * [Travis CI](https://travis-ci.org/)
