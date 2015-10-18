@@ -6,27 +6,21 @@ We've utilized three entities within our data model: Company, Investors, and Mem
 ** Oracle Data Model **
 ![Oracle Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445125066/oracle_data_model.png)
 
-### Hero
+### Company
 **Description:** 
--
--
--
--
--
-
+* **comp** 
+* **comp** 
+* **comp** 
+* **comp** 
 **Attributes:**
--
--
--
--
--
 
-### Set
+
+### Investor
 **Description:**
 
 **Attributes:**
 
-### Item
+### Member
 **Description:**
  
 **Attributes:**
