@@ -16,18 +16,18 @@ M:M (companies:members)
 **Description:**
 
 **Attributes:** 
-* **competitors** _(VARCHAR, 4000)_ - 
-* **acquitionsCount** _(Integer)_ - 
-* **headquarters** _(VARCHAR, 255)_ - 
-* **description** _(VARCHAR, 4000)_ - 
-* **categories** _(VARCHAR, 4000)_ - 
-* **websiteURL** _(VARCHAR, 4000)_ - 
-* **foundedDate** _(Date)_ - 
-* **contactInfo** _(VARCHAR, 255)_ - 
-* **employeesCount** _(Integer)_ - 
-* **companyName** _(VARCHAR, 255)_ - 
-* **totalFunding** _(DOUBLE)_ - 
-* **investorsCount** _(Integer)_ - 
+* **competitors** _(VARCHAR, 4000)_ - A list of all of a company's competitors. 
+* **acquitionsCount** _(Integer)_ - The total number of acquisitions, if any, and is defined as the process of one company obtaining another in pursuit of greater assets/resources.
+* **headquarters** _(VARCHAR, 255)_ - The location of the company's headquarters.
+* **description** _(VARCHAR, 4000)_ - A brief description of the company.
+* **categories** _(VARCHAR, 4000)_ - A list of categories that a company falls under (e.g. Enterprise Software, Governments, SaaS, IaaS, etc)
+* **websiteURL** _(VARCHAR, 4000)_ - The URL of the company's main webpage.
+* **foundedDate** _(Date)_ - The date in which a company was founded.
+* **contactInfo** _(VARCHAR, 255)_ - An email address of how to reach/get in touch with the company.
+* **employeesCount** _(Integer)_ - A rough estimation of the total number of employees. Note: We might need to change this from an Integer to a string, since most of the data given provides a range of the approximate number of employees.
+* **companyName** _(VARCHAR, 255)_ - The company's name.
+* **totalFunding** _(DOUBLE)_ - This is the total amount of funding, a summation of all funds invested by all investors.
+* **investorsCount** _(Integer)_ - The total number of investors of a given company.
 
 ### Investor
 **Description:**
