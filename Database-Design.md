@@ -1,5 +1,13 @@
 # Data Models
-We've utilized three entities within our data model: Company, Investors, and Members. Note that these entities are subject to change as we transition from phase to phase.
+We've utilized three entities within our data model: Company, Investors, and Members. Note that these entities are subject to change as we transition from phase to phase. We've implemented the following many-to-many relationships between each of these three entities based off of the following, possible conditions:
+
+M:M (companies:investors)
+* A company can have multiple investors
+* An investor can invest in multiple companies
+
+M:M (companies:members)
+* A company can have multiple employees
+* An employee can belong to multiple companies
 
 ## Oracle Data Model 
 ![Oracle Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445128115/oracle_data_model.png)
