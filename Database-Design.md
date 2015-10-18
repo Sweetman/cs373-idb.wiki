@@ -1,5 +1,3 @@
-# Database Design
-
 # Data Models
 We've utilized three entities within our data model: Company, Investors, and Members. Note that these entities are subject to change as we transition from phase to phase.
 
