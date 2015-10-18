@@ -4,7 +4,7 @@
 We've utilized three entities within our data model: Company, Investors, and Members. Note that these entities are subject to change as we transition from phase to phase.
 
 ## Oracle Data Model 
-![Oracle Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445127917/oracle_data_model.png)
+![Oracle Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445128115/oracle_data_model.png)
 
 ### Company
 **Description:**
