@@ -27,8 +27,25 @@ We've utilized three entities within our data model: Company, Investors, and Mem
 **Description:**
 
 **Attributes:**
+* **investorName** _(VARCHAR, 255)_ - 
+* **moneyInvested** _(Integer)_ - 
+* **investmentCount** _(Integer)_ - 
+* **headquarters** _(VARCHAR, 255)_ - 
+* **fundsRaised** _(Double)_ - 
+* **description** _(VARCHAR, 4000)_ - 
+* **websiteURL** _(VARCHAR, 4000)_ - 
+* **foundedDate** _(Date)_ - 
+* **type** _(VARCHAR, 4000)_ - 
+* **sectors** _(VARCHAR, 4000)_ - 
 
 ### Member
 **Description:**
  
 **Attributes:**
+* **type** _(VARCHAR, 255)_ - 
+* **memberName** _(VARCHAR, 255)_ - 
+* **gender** _(VARCHAR, 255)_ - 
+* **personalDetails** _(VARCHAR, 4000)_ - 
+* **education** _(VARCHAR, 4000)_ - 
+* **previousEmployment** _(VARCHAR, 4000)_ - 
+* **position** _(VARCHAR, 255)_ - 
