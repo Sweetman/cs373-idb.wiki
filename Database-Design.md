@@ -8,8 +8,18 @@ We've utilized three entities within our data model: Company, Investors, and Mem
 
 ### Hero
 **Description:** 
+-
+-
+-
+-
+-
 
 **Attributes:**
+-
+-
+-
+-
+-
 
 ### Set
 **Description:**
