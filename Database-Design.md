@@ -19,42 +19,63 @@ A champion is a being or person that has been summoned to wage battle in the Lea
 * **name** 
      _(VARCHAR, 255)_ - The unique name of the Champion that acts as the primary key for this model. 
 * **allytips** 
-     _(BLOB)_ - 
+     _(BLOB)_ - A series of tips for allies of this Champion, provided in the form of an array of strings.
 * **enemytips** 
-     _(BLOB)_ - 
+     _(BLOB)_ - A series of tips for enemies of this Champion, provided in the form of an array of strings.
 * **blurb** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - A short blurb or description about the Champion.
 * **id** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - The unique id of the Champion. Given the dataset, this id will be the same as the ‘name’ of the champion and thus, can also serve as the primary key.
 * **image** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - The image path and name to the Champion’s icon.
 * **key** 
-     _(Integer)_ - 
+     _(Integer)_ 
 * **lore** 
-     _(VARCHAR, 9999)_ - 
+     _(VARCHAR, 9999)_ - The unique story behind each of the Champions and their rise to join the League of Legends.
 * **partype** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ 
 * **title** 
-     _(VARCHAR, 4000)_ - 
-* **champion_tag**
+     _(VARCHAR, 4000)_ - The unique title given to each Champion.
+* **champion_tag**: 
 * **champion_skin**
-* **champion_passive**
-* **champion_info**
-
-
-
-
-
-
+* **champion_passive**: The champion’s passive ability which is distinguished 
+* **champion_info**: The attack, defense, difficulty, and magic attributes of the Champion.
+* **champion_stat**: A in-depth and detailed measure of each Champion.
 
 ### Ability
 **Description:**
 A Champion’s abilities are a unique characteristic of each champion that separates them apart from the other champions. Its abilities can be characterized as Basic, Passive, and Ultimate which can determine the style or role a champion plays on a team in the Fields of Justice. Every champion has at least five unique abilities, four of which are learned throughout the course of the battle and requires leveling the champion to acquire/spending ability points, one of which is an innate passive ability that can be leveled. There’s a 1:M relationship between Champion:Ability, as each champion possesses multiple abilities.
 
 **Attributes:**
+* **description** 
+     _(VARCHAR, 4000)_ - 
+* **costType** 
+     _(VARCHAR, 255)_ - 
+* **id** 
+     _(VARCHAR, 255)_ - 
+* **image** 
+     _(VARCHAR, 255)_ - 
+* **maxrank** 
+     _(Integer)_ - 
+* **spell_name** 
+     _(Integer)_ - 
 
 ### Item
 **Description:**
 As the game progresses, players acquire currency in the form of gold and can spend it on power items to improve the champion’s performance. Each item provides a unique bonus such as faster movement, improved damaged, increased durability, reduced ability cooldowns. There’s a 1:M relationship between Champion:Item respectively, as each player can purchase/obtain multiple items for their champion during the course of a game.
 
 **Attributes:**
+* **item_name** 
+     _(VARCHAR, 255)_ - 
+* **group** 
+     _(VARCHAR, 255)_ - 
+* **description** 
+     _(VARCHAR, 4000)_ - 
+* **plaintext** 
+     _(VARCHAR, 4000)_ - 
+* **image** 
+     _(VARCHAR, 255)_ - 
+* **item_stat**
+* **item_gold**
+* **item_tag**
+
