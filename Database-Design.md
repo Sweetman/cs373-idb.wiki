@@ -4,7 +4,6 @@ We've utilized three major entities within our data model: Champion, Ability, an
 **Figure #. UML Class Diagram**
 
 ![UML Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445291615/yuml_data_model.png)
-http://yuml.me/edit/fd0f0773
 
 ## Oracle Data Model 
 **Figure #. Oracle Logical Model**
@@ -28,19 +27,15 @@ A champion is a being or person that has been summoned to wage battle in the Lea
      _(VARCHAR, 255)_ - The unique id of the Champion. Given the dataset, this id will be the same as the ‘name’ of the champion and thus, can also serve as the primary key.
 * **image** 
      _(VARCHAR, 255)_ - The image path and name to the Champion’s icon.
-* **key** 
-     _(Integer)_ 
 * **lore** 
      _(VARCHAR, 9999)_ - The unique story behind each of the Champions and their rise to join the League of Legends.
-* **partype** 
-     _(VARCHAR, 255)_ 
 * **title** 
-     _(VARCHAR, 4000)_ - The unique title given to each Champion.
-* **champion_tag**: 
-* **champion_skin**
+     _(VARCHAR, 4000)_ - The unique title given to each Champion
+* **champion_tag**: A set of tags that defines the type of the Champion
+* **champion_skin**: The image path and name to the Champion's skins, loading, and splash pages
 * **champion_passive**: The champion’s passive ability which is distinguished 
 * **champion_info**: The attack, defense, difficulty, and magic attributes of the Champion.
-* **champion_stat**: A in-depth and detailed measure of each Champion.
+* **champion_stat**: A in-depth and detailed measure of each Champion
 
 ### Ability
 **Description:**
