@@ -6,12 +6,6 @@ We've utilized three major entities within our data model: Champion, Ability, an
 ![UML Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445291615/yuml_data_model.png)
 http://yuml.me/edit/fd0f0773
 
-1:M (Champion : Item)
-* A Champion can obtain multiple items during a game
-
-1:M (Champion : Ability)
-* A Champion has multiple abilities at its disposal. By default, each champion has four set abilities.
-
 ## Oracle Data Model 
 **Figure #. Oracle Logical Model**
 
@@ -31,6 +25,6 @@ A Champion’s abilities are a unique characteristic of each champion that separ
 
 ### Item
 **Description:**
-As the game progresses, players acquire currency in the form of gold and can spend it on power items to improve the champion’s performance. Each item provides a unique bonus such as faster movement, improved damaged, increased durability, reduced ability cooldowns. There’s a 1:M relationship between Champion:Item respectively, as each player can purchase multiple items for their champion.
+As the game progresses, players acquire currency in the form of gold and can spend it on power items to improve the champion’s performance. Each item provides a unique bonus such as faster movement, improved damaged, increased durability, reduced ability cooldowns. There’s a 1:M relationship between Champion:Item respectively, as each player can purchase/obtain multiple items for their champion during the course of a game.
 
 **Attributes:**
