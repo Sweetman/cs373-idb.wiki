@@ -61,16 +61,16 @@ As the game progresses, players acquire currency in the form of gold and can spe
 
 **Attributes:**
 * **item_name** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - The unique name of the Item that acts as the primary key for this model. 
 * **group** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - The grouping of the Item.
 * **description** 
-     _(VARCHAR, 4000)_ - 
+     _(VARCHAR, 4000)_ - A description of the Item and the exact stat bonuses provided to the Champion.
 * **plaintext** 
-     _(VARCHAR, 4000)_ - 
+     _(VARCHAR, 4000)_ - A short description of the Item.
 * **image** 
-     _(VARCHAR, 255)_ - 
-* **item_stat**
-* **item_gold**
-* **item_tag**
+     _(VARCHAR, 255)_ - The image path and name to the Item's icon.
+* **item_stat**: The exact stats provided by the Item
+* **item_gold**: The base cost along with it's resell value.
+* **item_tag**: A set of tags that defines the type of the Item.
 
