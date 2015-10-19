@@ -1,6 +1,9 @@
 # Data Models
 We've utilized three entities within our data model: Activities, Athletes, and Clubs. Notes that these entities and their attributes are subject to change as we transition from phase to phase. We've implemented the following relationships between each of these three entities along with a simple justification:
 
+**Figure #. UML Class Diagram**
+![UML Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445236453/strava_uml.png)
+
 M:M (Athlete:Activity)
 * An athlete can perform many activities
 * An activity can be composed of multiple athletes
@@ -10,11 +13,16 @@ M:M (Athlete:Club)
 * A club can be be composed of multiple athletes
 
 ## Oracle Data Model 
-![Oracle Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445224209/strava_data_model.png)
+**Figure #. Oracle Logical Model**
+
+![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445236922/strava_logical_model.png)
+
+**Figure #. Oracle Relational Model**
+![Oracle Relational Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445236922/strava_relational_model.png)
 
 ### Athlete
 **Description:**
-Athletes are Strava users, Strava users are athletes.
+Athletes are composed soley of Strava users and communicty, and Strava users are athletes. These athletes are found globally and may include both runners, cyclists, swimmers, both amateur and professional.
 
 **Attributes:** 
 * **id** _(Integer)_ 
@@ -42,7 +50,7 @@ Athletes are Strava users, Strava users are athletes.
 
 ### Activity
 **Description:**
-Activities are the base object for Strava runs, rides, swims, etc.
+Activities are the base objects for Strava runs, rides, swims, etc. These activities can be based on an individual basis for a single user but may also encompass a group of multiple users. It should be noted that multiple attributes within the activity model are relevant to a single set of activities (e.g. average_watts which pertains to "rides" only).
 
 **Attributes:**
 * **id** _(Integer)_  
@@ -85,7 +93,7 @@ Activities are the base object for Strava runs, rides, swims, etc.
 
 ### Club
 **Description:**
-Clubs represent groups of athletes on Strava.  
+Clubs represent groups of athletes on Strava. 
 
 **Attributes:**
 * **id** _(Integer)_ 
