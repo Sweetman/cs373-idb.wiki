@@ -1,5 +1,5 @@
 # Data Models
-We've utilized three major entities within our data model: Champion, Ability, and Item. Sub-entities include: Champion_Skin, Champion_Passive, Champion_Info, Champion_Tag, Item_State, Item_Gold, Item_Tag which will not be discussed in detail here. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. We've implemented the following relationships between each of these three major entities given their justifications.
+We've utilized three major entities within our data model: Champion, Ability, and Item. Sub-entities include: Champion_Skin, Champion_Passive, Champion_Info, Champion_Tag, Item_State, Item_Gold, Item_Tag which will not be discussed in detail here and merely used as a means of facilitating data-scraping. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. We've implemented the following relationships between each of these three major entities given their justifications.
 
 **Figure #. UML Class Diagram**
 
