@@ -12,7 +12,7 @@ We've utilized three major entities within our data model: Champion, Ability, an
 
 ### Champion
 **Description:**
-A champion is a being or person that has been summoned to wage battle in the League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends. 
+A champion is a person or being that has been summoned to wage battle in the League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends, all of them bringing their own unique set of abilities, traits and characteristics. They're fighting styles and attributes dictate their use and role in the Fields of Justice.
 
 **Attributes:** 
 * **name** 
@@ -26,20 +26,20 @@ A champion is a being or person that has been summoned to wage battle in the Lea
 * **id** 
      _(VARCHAR, 255)_ - The unique id of the Champion. Given the dataset, this id will be the same as the ‘name’ of the champion and thus, can also serve as the primary key.
 * **image** 
-     _(VARCHAR, 255)_ - The image path and name to the Champion’s icon.
+     _(VARCHAR, 255)_ - The image path and name to the Champion’s icon within our database/image cloud.
 * **lore** 
      _(VARCHAR, 9999)_ - The unique story behind each of the Champions and their rise to join the League of Legends.
 * **title** 
      _(VARCHAR, 4000)_ - The unique title given to each Champion.
-* **champion_tag**: A set of tags that defines the type of the Champion.
-* **champion_skin**: The image path and name to the Champion's skins, loading, and splash pages.
-* **champion_passive**: The champion’s passive ability which is distinguished.
-* **champion_info**: The attack, defense, difficulty, and magic attributes of the Champion.
-* **champion_stat**: An in-depth and detailed measure of each Champion.
+* **champion_tag**: Entity that contains a set of tags that defines the type of the Champion and their main usage roles.
+* **champion_skin**: Entity that contains the image path and name to the Champion's skins, loading, and splash pages.
+* **champion_passive**: Entity that contains the champion’s passive ability.
+* **champion_info**: Entity containing the attack, defense, difficulty, and magic attributes of the Champion.
+* **champion_stat**: Entity containing an in-depth and detailed measure of each Champion's skill-set and abilities.
 
 ### Ability
 **Description:**
-A Champion’s abilities are a unique characteristic of each champion that separates them apart from the other champions. Its abilities can be characterized as Basic, Passive, and Ultimate which can determine the style or role a champion plays on a team in the Fields of Justice. Every champion has at least five unique abilities, four of which are learned throughout the course of the battle and requires leveling the champion to acquire/spending ability points, one of which is an innate passive ability that can be leveled. There’s a 1:M relationship between Champion:Ability, as each champion possesses multiple abilities.
+A Champion’s abilities are a unique characteristic of each champion that separates them apart from the other champions. Its abilities can be characterized as Basic, Passive, and Ultimate which can determine the style or role a champion plays on a team in the Fields of Justice. Every champion has at least five unique abilities, four of which are learned throughout the course of the battle and requires leveling the champion to acquire/spending ability points, one of which is an innate passive ability that can't be leveled. There’s a 1:M relationship between Champion:Ability, as each champion possesses multiple abilities.
 
 **Attributes:**
 * **description** 
@@ -49,9 +49,9 @@ A Champion’s abilities are a unique characteristic of each champion that separ
 * **id** 
      _(VARCHAR, 255)_ - The unique name of the Champion's ability that acts as the primary key for this model. 
 * **image** 
-     _(VARCHAR, 255)_ - The image path and name to the Champion’s abilities icon.
+     _(VARCHAR, 255)_ - The image path and name to the Champion’s abilities icon in our database/image cloud.
 * **maxrank** 
-     _(Integer)_ - The highest level of the ability.
+     _(Integer)_ - The highest level of the ability. As a player increases the rank of a champion, ability points can be spent improving the strength and power of an ability, improving its rank.
 * **spell_name** 
      _(Integer)_ - The unique name of the Champion's ability.
 
@@ -69,8 +69,8 @@ As the game progresses, players acquire currency in the form of gold and can spe
 * **plaintext** 
      _(VARCHAR, 4000)_ - A short description of the Item.
 * **image** 
-     _(VARCHAR, 255)_ - The image path and name to the Item's icon.
-* **item_stat**: The exact stats provided by the Item
+     _(VARCHAR, 255)_ - The image path and name to the Item's icon in the database/image cloud.
+* **item_stat**: The exact stats provided by the Item.
 * **item_gold**: The base cost along with it's resell value.
-* **item_tag**: A set of tags that defines the type of the Item.
+* **item_tag**: A set of tags that defines the type of the Item which can be used to categorize the type of each item.
 
