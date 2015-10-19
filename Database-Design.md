@@ -30,12 +30,12 @@ A champion is a being or person that has been summoned to wage battle in the Lea
 * **lore** 
      _(VARCHAR, 9999)_ - The unique story behind each of the Champions and their rise to join the League of Legends.
 * **title** 
-     _(VARCHAR, 4000)_ - The unique title given to each Champion
-* **champion_tag**: A set of tags that defines the type of the Champion
-* **champion_skin**: The image path and name to the Champion's skins, loading, and splash pages
-* **champion_passive**: The champion’s passive ability which is distinguished 
+     _(VARCHAR, 4000)_ - The unique title given to each Champion.
+* **champion_tag**: A set of tags that defines the type of the Champion.
+* **champion_skin**: The image path and name to the Champion's skins, loading, and splash pages.
+* **champion_passive**: The champion’s passive ability which is distinguished.
 * **champion_info**: The attack, defense, difficulty, and magic attributes of the Champion.
-* **champion_stat**: A in-depth and detailed measure of each Champion
+* **champion_stat**: An in-depth and detailed measure of each Champion.
 
 ### Ability
 **Description:**
