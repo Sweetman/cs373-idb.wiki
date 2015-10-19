@@ -1,7 +1,7 @@
 > **Disclaimer:** This technical report hosted on GitHub Wiki is for a series of educational projects for CS373: Software Engineering at the University of Texas at Austin with [Professor Glenn Downing](https://github.com/gpdowning) in Fall 2015. Our goal was to "create a Web app hosted on Rackspace that emulates IMDB to track something" [(source)](https://www.cs.utexas.edu/users/downing/cs373/projects/IDB1.html). 
 
 ### The Web Application:
-* [TBSA](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+* [Spartacus](https://www.youtube.com/watch?v=dQw4w9WgXcQ) *Subject to change*
 
 ### The Team:
 * [James Sweetman](https://github.com/Sweetman)
@@ -13,8 +13,7 @@
 ### Tools Used:
 * API:
     * [Apiary](https://apiary.io/)
-    * [CrunchBase](http://data.crunchbase.com/)
-    * [AngelList](https://angel.co/api)
+    * [Strava](https://strava.github.io/api/)
 * Collaboration:
     * [Slack](https://slack.com/)
     * [Github](https://github.com/)
