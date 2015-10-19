@@ -43,17 +43,17 @@ A Champion’s abilities are a unique characteristic of each champion that separ
 
 **Attributes:**
 * **description** 
-     _(VARCHAR, 4000)_ - 
+     _(VARCHAR, 4000)_ - A description of the Champion's Ability.
 * **costType** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - The type of cost of the Ability (e.g. mana, energy)
 * **id** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - The unique name of the Champion's ability that acts as the primary key for this model. 
 * **image** 
-     _(VARCHAR, 255)_ - 
+     _(VARCHAR, 255)_ - The image path and name to the Champion’s abilities icon.
 * **maxrank** 
-     _(Integer)_ - 
+     _(Integer)_ - The highest level of the ability.
 * **spell_name** 
-     _(Integer)_ - 
+     _(Integer)_ - The unique name of the Champion's ability.
 
 ### Item
 **Description:**
