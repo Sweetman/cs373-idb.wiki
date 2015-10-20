@@ -22,3 +22,13 @@ In addition, the wiki leaves out a majority of the artwork and skins associated 
 Figure 3 is the perfect representation of what most of us have experienced at least once in our lifetimes: cluttered forums. It's often very difficult to get this right and more often than not, the search feature simply doesn't work or fails to pull the page that you're looking for. In order to resolve this issue, we plan on providing a lot of the data that's explained within the forums such as the best items to buy for a particular champion, lane usage, as well as where to spend ability points.
 
 # Use Cases
+Ideally, our web application is geared towards beginners and casual players. However, by providing more specific sets of information such as build guides or even general counter guides for specific champions, we are inherently supporting more advanced/ranked players as well.
+
+* **Beginners**
+One of the most attractive aspect of League of Legend stems from its visual and social appeal. A lot of the forums and wikis fail to provide these aspects, therefore our web application will be geared towards informing and teaching beginners the basics of the game as well as introduce the story behind the champions through their skins/splash pages, lore, as well as their specialities within the game.
+
+* **Casual**
+For the more casual players, it's imperative to be knowledgeable of each champion and the items that can be bought throughout the course of the game. Our web application ultimately serves as a quick handbook and reference tool for searching up the abilities, strengths and weaknesses of particular champions as well as the recommended paths to take within a battle.
+
+* **Advanced/Ranked**
+This would include gamers who have exceeded the beginner/casual perspectives and are fully understanding of the basic mechanics of the game. By working with multiple data sources, we can effectively data scrape particular information such as builds and their performance in matches as well as provide leader boards for certain champions.
