@@ -6,10 +6,10 @@ League of Legends, one of the most popular games in the world with over 70 milli
 # The Problem and Purpose
 As an entry-level player or "noob" who's unfamiliar with the mechanics (macro vs micro) and characteristics (RTS, MOBA, RPG) of the game that define League of Legends, the game itself can be rather difficult to learn. The mechanics of the game which might often involve button smashing/clicking can usually be learned through experience or simply by playing CO-OP or against an AI. However, one of the biggest factors that distinguishes a player's ability and skills is knowledge of each champion's abilities and item selections that can be bought throughout the game.
 
-### Figure 1 - Non-Essential Data
+** Figure 1 - Non-Essential Data **
 ![Official League of Legends Wiki](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445301937/league_of_legends_wiki.png)
 
-### Figure 2 - Unintuitive/Bland Interface
+** Figure 2 - Unintuitive/Bland Interface **
 ![Official League of Legends Wiki](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445302448/league_of_legends_cluttered_data.png)
 
 Many of the wikis provided for League of Legends champions are simply put, insufficient and rather difficult to interpret. [leagueoflegends.wikia](http://leagueoflegends.wikia.com/wiki/List_of_champions) offers a wide variety of basic information relevant to learning the game, but the interface is cluttered and presents champion data such as the basic attributes (attack, defense, ability, difficulty) that are generally more useless than helpful to beginner players (as represented in Figure 1). Figure 2 displays information about the particular abilities of a champion and can be a little overwhelming. Therefore, the goal of our web application serves to analyze and display data in the most informative and intuitive manner. Rather than cluttering each champion's attributes into a single table cell, we plan to offer individual pages for each champion, providing the most important attributes, skills and details of the champion.
