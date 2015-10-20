@@ -1,0 +1,32 @@
+# Background
+Our API is a RESTful API documented on Apiary. An API is an interface into a software application that provides access to information and routines in an easy to use manner. REST is an architecture often used for an API that communicates over HTTP and uses the same "verbs" as a web browser to retrieve the data, which is returned as a JSON object. Apiary is website that offers testing, collaboration and blueprints for API documentation.
+
+# Our API
+The API handles requests for our three main models: Champions, Spells, and Items. Through it you can request all of a model to be listed or specify one to be retrieved by its Primary Key. The documentation can be found on [Apiary](http://docs.leagueidb.apiary.io/) and also in this repo as `apiary.apib`.
+
+## Champions
+Champions are playable characters with unique abilities. There are two use cases for Champions.
+
+* List all Champions
+`/api/champions/ [GET]` This request will return a list of all Champions in the database.
+
+* Retrieve a Champion by name
+`/api/champions/{champ_name} [GET]` This request will return information for an individual Champion, identified by their name. If there is no Champion with the specified name, the response will be a 404.
+
+## Spells
+Spells are special abilities. There are two use cases for Spells.
+
+* List all Spells
+`/api/spells/ [GET]` This request will return a list of all Spells in the database.
+
+* Retrieve a Spell by ID
+`/api/spells/{id} [GET]` This request will return information for an individual Spell, identified by its ID. If there is no Spell with the specified ID, the response will be a 404.
+
+## Items
+Items augment a Champion's abilities. There are two use cases for Items.
+
+* List all Items
+`/api/items/ [GET]` This request will return a list of all Items in the database.
+
+* Retrieve an Item by name
+`/api/items/{item_name} [GET]` This request will return information for an individual Item, identified by their name. If there is no Item with the specified name, the response will be a 404.
