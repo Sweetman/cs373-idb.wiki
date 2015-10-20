@@ -21,3 +21,4 @@ In addition, the wiki leaves out a majority of the artwork and skins associated 
 
 Figure 3 is the perfect representation of what most of us have experienced at least once in our lifetimes: cluttered forums. It's often very difficult to get this right and more often than not, the search feature simply doesn't work or fails to pull the page that you're looking for. In order to resolve this issue, we plan on providing a lot of the data that's explained within the forums such as the best items to buy for a particular champion, lane usage, as well as where to spend ability points.
 
+# Use Cases
