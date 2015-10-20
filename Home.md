@@ -21,17 +21,18 @@
     * [SQLite](https://www.sqlite.org/)
     * [PostgreSQL](http://www.postgresql.org/)
 * Frontend:
-    * [Adobe Photoshop CS5](http://www.adobe.com/products/photoshop.html)
     * [AngularJS](https://angularjs.org/)
     * [Bootstrap](http://getbootstrap.com/)
     * [Flask](http://flask.pocoo.org/)
     * [jQuery](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=jquery)
 * Data Modeling:
-    * [Oracle SQL Developer Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html)
+    * [Oracle SQL Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html)
     * [yUML](http://yuml.me/)
-    * [Creately Use Case Diagram](http://creately.com/diagram-type/use-case)
 * Server & Hosting:
     * [Namecheap](https://nc.me/)
     * [Rackspace](http://www.rackspace.com/)
 * Testing
     * [Travis CI](https://travis-ci.org/)
+* Extra
+    * [Data Dragon](http://ddragon.leagueoflegends.com/tool/)
+    * [Solomid](http://www.solomid.net/)
