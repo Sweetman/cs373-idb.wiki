@@ -7,5 +7,6 @@
 * [Oracle Data Model](https://github.com/Sweetman/cs373-tbsa/wiki/Database-Design#oracle-data-model)
  4. RESTful API 
  5. Front End
- 6. [Web Server](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#namecheap)
+ 6. [Web Server](https://github.com/Sweetman/cs373-idb/wiki/Web-Server)
 * [Namecheap](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#namecheap)
+* [Rackspace](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#rackspace)
