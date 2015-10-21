@@ -8,3 +8,4 @@
  4. RESTful API 
  5. Front End
  6. Web Server
+* [Namecheap](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#namecheap)
