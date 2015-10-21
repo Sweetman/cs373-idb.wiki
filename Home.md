@@ -17,8 +17,8 @@
 * Collaboration:
     * [Slack](https://slack.com/)
     * [Github](https://github.com/)
+    * [Trello](https://trello.com/)
 * Database:
-    * [SQLite](https://www.sqlite.org/)
     * [PostgreSQL](http://www.postgresql.org/)
 * Frontend:
     * [AngularJS](https://angularjs.org/)
