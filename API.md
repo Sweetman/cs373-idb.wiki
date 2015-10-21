@@ -31,5 +31,3 @@ Items augment a Champion's abilities. There are two use cases for Items.
 
 * Retrieve an Item by name
 `/api/items/{item_name} [GET]` This request will return information for an individual Item, identified by their name. If there is no Item with the specified name, the response will be a 404.
-
-hello world
