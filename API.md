@@ -6,7 +6,7 @@
 ![https://apiary.io/how-it-works](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445461500/apiary_quote.png)
 
 # Our API
-Our RESTful API handles requests for our three main models: Champion, Ability, and Item. The user can request all entries for a given model as a list or specify a single entry by its id/primary key. The documentation for our API can be found [here](http://docs.leagueidb.apiary.io/) and within the repo [here](https://github.com/Sweetman/cs373-idb/blob/master/apiary.apib). Currently, our web application only supports HTTP GET requests made to our API.
+Our RESTful API handles requests for our three main models: Champion, Ability, and Item. The user can request all entries for a given model as a list or specify a single entry by its id/primary key. The documentation for our API can be found [here](http://docs.leagueidb.apiary.io/) and within the repo([Source](https://github.com/Sweetman/cs373-idb/blob/master/apiary.apib)). Currently, our web application only supports HTTP GET requests made to our API.
 
 ## Champions
 Champions are playable characters with unique abilities. There are two use cases for Champions.
