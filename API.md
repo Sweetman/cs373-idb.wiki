@@ -2,7 +2,7 @@
 Our API is a RESTful API documented on Apiary. An API is an interface into a software application that provides access to information and routines in an easy to use manner. REST is an architecture often used for an API that communicates over HTTP and uses the same "verbs" as a web browser to retrieve the data, which is returned as a JSON object. Apiary is a website that offers testing, collaboration and blueprints for API documentation.
 
 # Our API
-The API handles requests for our three main models: Champions, Spells, Items. The user can request all of a model to be listed or specify one to be retrieved by its Primary Key. The documentation can be found on [Apiary](http://docs.leagueidb.apiary.io/) and also in this repo as `apiary.apib`.
+The API handles requests for our three main models: Champions, Abilities, Items. The user can request all of a model to be listed or specify one to be retrieved by its Primary Key. The documentation can be found on [Apiary](http://docs.leagueidb.apiary.io/) and also in this repo as `apiary.apib`.
 
 ## Champions
 Champions are playable characters with unique abilities. There are two use cases for Champions.
@@ -13,14 +13,14 @@ Champions are playable characters with unique abilities. There are two use cases
 * Retrieve a Champion by name
 `/api/champions/{champ_name} [GET]` This request will return information for an individual Champion, identified by their name. If there is no Champion with the specified name, the response will be a 404.
 
-## Spells
-Spells are special abilities. There are two use cases for Spells.
+## Abilities
+Abilities are the moves available to Champions. There are two use cases for Abilities.
 
-* List all Spells
-`/api/spells/ [GET]` This request will return a list of all Spells in the database.
+* List all Abilities
+`/api/abilities/ [GET]` This request will return a list of all Abilities in the database.
 
-* Retrieve a Spell by ID
-`/api/spells/{id} [GET]` This request will return information for an individual Spell, identified by its ID. If there is no Spell with the specified ID, the response will be a 404.
+* Retrieve an Ability by ID
+`/api/abilities/{ability_id} [GET]` This request will return information for an individual Ability, identified by its ID. If there is no Ability with the specified ID, the response will be a 404.
 
 ## Items
 Items augment a Champion's abilities. There are two use cases for Items.
