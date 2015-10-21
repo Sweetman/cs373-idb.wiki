@@ -5,3 +5,6 @@
 * [Use Cases](https://github.com/Sweetman/cs373-idb/wiki/Introduction#use-cases)
  3. [Database Design](https://github.com/Sweetman/cs373-tbsa/wiki/Database-Design)
 * [Oracle Data Model](https://github.com/Sweetman/cs373-tbsa/wiki/Database-Design#oracle-data-model)
+ 4. RESTful API 
+ 5. Front End
+ 6. Rackspace Server
