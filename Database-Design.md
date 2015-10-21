@@ -1,10 +1,14 @@
 # Data Models
 We've utilized three major entities within our data model: Champion, Ability, and Item. Sub-entities include: Champion_Skin, Champion_Passive, Champion_Info, Champion_Tag, Item_State, Item_Gold, Item_Tag which will not be discussed in detail here. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. We've implemented the following relationships between each of these three major entities given their justifications.
 
-**Figure #. UML Class Diagram**
+**Figure #. Simplified UML Class Diagram**
 http://yuml.me/edit/0b8ab716
 
-![UML Data Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445404406/lol_uml.png)
+![UML Data Model 1](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445291615/yuml_data_model.png)
+
+**Figure #. Complete UML Class Diagram**
+![UML Data Model 2](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445404406/lol_uml.png)
+This UML data model provides a simplified means of understanding our data set by providing the associations and multiplicity between each entity found within our data model.
 
 ## Oracle Data Model 
 **Figure #. Oracle Logical Model**
