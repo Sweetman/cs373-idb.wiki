@@ -85,3 +85,5 @@ As the game progresses, players acquire currency in the form of gold and can spe
 * **item_gold**: The base cost along with it's resell value.
 * **item_tag**: A set of tags that defines the type of the Item which can be used to categorize the type of each item.
 
+# PostgreSQL
+
