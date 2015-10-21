@@ -86,4 +86,7 @@ As the game progresses, players acquire currency in the form of gold and can spe
 * **item_tag**: A set of tags that defines the type of the Item which can be used to categorize the type of each item.
 
 # PostgreSQL
+For our database backend, we've decided to use PostgreSQL. PostgreSQL is very similar to Oracle DBs in respect to performance, however, Postgre allows for server-side scripting and user-defined functions and supports lots of advanced data types, many of which are lacking in OracleDB. In respects to the data models created in Postgre, the exact models that were created using [Oracle Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html) were translated and replicated in Postgre.
 
+#SQLAlchemy
+Deals with relational databases in comparison to your no-SQL databases. Abstraction that allows you to write code that works for multiple databases. It allows you to construct Python objects which can be mapped to relational database tables (in our case, our PostgreSQL database). It provides a query system which loads objects and attributes using SQL generated from mappings.
