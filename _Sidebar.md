@@ -6,7 +6,7 @@
  3. [Database Design](https://github.com/Sweetman/cs373-tbsa/wiki/Database-Design)
 * [Oracle Data Model](https://github.com/Sweetman/cs373-tbsa/wiki/Database-Design#oracle-data-model)
  4. [RESTful API] (https://github.com/Sweetman/cs373-idb/wiki/API)
-* [Our API](https://github.com/Sweetman/cs373-idb/wiki/API/_edit#our-api)
+* [Our API](https://github.com/Sweetman/cs373-idb/wiki/API/#our-api)
  5. [Front End] (https://github.com/Sweetman/cs373-idb/wiki/Front-End)
  6. [Web Server](https://github.com/Sweetman/cs373-idb/wiki/Web-Server)
 * [Namecheap](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#namecheap)
