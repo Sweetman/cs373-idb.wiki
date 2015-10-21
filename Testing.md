@@ -1,1 +1,3 @@
-adf
+Our Unit Tests test the functionality of our API to ensure that we're making valid HTTP GET requests. Our unit tests can be found [here](https://github.com/Sweetman/cs373-idb/blob/master/idb/tests.py). Please note that our unit tests will not work until Phase 2 when the database information and the RESTful API have been integrated successfully.
+
+In order to test the functionality of our RESTful API, we're making a GET request to retrieve a specific set of data. After retrieving the data, they're stored into a Json object
