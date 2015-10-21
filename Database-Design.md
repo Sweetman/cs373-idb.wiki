@@ -8,7 +8,7 @@ We've utilized three major entities within our data model: Champion, Ability, an
 ## Oracle Data Model 
 **Figure #. Oracle Logical Model**
 
-![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445382809/league_data_model.png)
+![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445403625/league_model.png)
 
 ### Champion
 **Description:**
