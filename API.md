@@ -15,7 +15,7 @@ Champions are playable characters with unique abilities. There are two use cases
 `/api/champions/ [GET]` This request will return a list of all Champions in the database.
 
 * **Retrieve a Champion by name:**
-`/api/champions/{champ_name} [GET]` This request will return information for an individual Champion identified by their name. If there is no Champion with the specified name, the response will be a 404.
+`/api/champions/{champ_name} [GET]` This request will return information for an individual Champion identified by their name. If there is no Champion with the specified name, the response will return a 404 Not Found error.
 
 ## Abilities
 Abilities are the moves available to Champions. There are two use cases for Abilities.
@@ -24,7 +24,7 @@ Abilities are the moves available to Champions. There are two use cases for Abil
 `/api/abilities/ [GET]` This request will return a list of all Abilities in the database.
 
 * **Retrieve an Ability by ID:**
-`/api/abilities/{ability_id} [GET]` This request will return information for an individual Ability identified by its ID. If there is no Ability with the specified ID, the response will be a 404.
+`/api/abilities/{ability_id} [GET]` This request will return information for an individual Ability identified by its ID. If there is no Ability with the specified ID, the response will return a 404 Not Found error.
 
 ## Items
 Items augment a Champion's abilities and can be purchased throughout the course of a game. There are two use cases for Items.
@@ -33,4 +33,4 @@ Items augment a Champion's abilities and can be purchased throughout the course 
 `/api/items/ [GET]` This request will return a list of all Items in the database.
 
 * **Retrieve an Item by name:**
-`/api/items/{item_name} [GET]` This request will return information for an individual Item identified by their name. If there is no Item with the specified name, the response will be a 404.
+`/api/items/{item_name} [GET]` This request will return information for an individual Item identified by their name. If there is no Item with the specified name, the response will return a 404 Not Found error.
