@@ -1,12 +1,10 @@
 # Background
-* **API: ** An API (Application-web-service) serves as an interface or higher level abstraction into a software/web application that provides access to a set of resources through a set of routines, tools, and protocols in an easy-to-use manner. REST is an architecture
-* **REST:** REST is an architecture often used for an API that communicates over HTTP and uses the same "verbs" as a web browser to retrieve the data, which is returned as a JSON object. 
-* **Apiary:** Apiary is a website that offers testing, collaboration, and blueprints for API documentation.
-
-Our API is based off a RESTful service model that's documented with [Apiary](https://apiary.io/).
+* **API:** An API (Application-web-service) serves as an interface or higher level abstraction into a software/web application that provides access to a set of resources through a set of routines, tools, and protocols in an easy-to-use manner. 
+* **REST:** REST is an architecture often used for an API that communicates over HTTP and uses the same "verbs" as a web browser to retrieve the data, which is often returned as a JSON object. 
+* **Apiary:** [Apiary](https://apiary.io/) is a website that offers testing, collaboration, and blueprints for API documentation.
 
 # Our API
-The API handles requests for our three main models: Champions, Abilities, Items. The user can request all of a model to be listed or specify one to be retrieved by its Primary Key. The documentation can be found on [Apiary](http://docs.leagueidb.apiary.io/) and also in this repo as `apiary.apib`.
+Our RESTful API handles requests for our three main models: Champion, Ability, and Item. The user can request all entries for a given model to be listed or specify a single entry by its Primary Key. The documentation for our API can be found [here](http://docs.leagueidb.apiary.io/) and also in this repo as 'apiary.apib'.
 
 ## Champions
 Champions are playable characters with unique abilities. There are two use cases for Champions.
