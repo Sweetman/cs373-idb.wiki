@@ -1,5 +1,5 @@
 # Background
-Our API is a RESTful API documented on Apiary. An API is an interface into a software application that provides access to information and routines in an easy to use manner. REST is an architecture often used for an API that communicates over HTTP and uses the same "verbs" as a web browser to retrieve the data, which is returned as a JSON object. Apiary is a website that offers testing, collaboration and blueprints for API documentation.
+Our API is a RESTful API documented on [Apiary](https://apiary.io/). An API is an interface into a software application that provides access to information and routines in an easy to use manner. REST is an architecture often used for an API that communicates over HTTP and uses the same "verbs" as a web browser to retrieve the data, which is returned as a JSON object. Apiary is a website that offers testing, collaboration and blueprints for API documentation.
 
 # Our API
 The API handles requests for our three main models: Champions, Abilities, Items. The user can request all of a model to be listed or specify one to be retrieved by its Primary Key. The documentation can be found on [Apiary](http://docs.leagueidb.apiary.io/) and also in this repo as `apiary.apib`.
