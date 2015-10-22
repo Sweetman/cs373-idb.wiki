@@ -1,3 +1,5 @@
+![hardcarry.me](http://res.cloudinary.com/dt00l9fzb/image/upload/v1445502291/hardcarry-icon.png)
+
 # Design Goals & Inspiration
 
 ###Visual Appeal
