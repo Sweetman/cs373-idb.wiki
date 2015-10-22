@@ -3,7 +3,7 @@
 ### The Web Application:
 * [HardCarry](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-### The Team:
+### DreamForce:
 * [James Sweetman](https://github.com/Sweetman)
 * [Kevin Lin](https://github.com/kevin-lin)
 * [Jeffrey Li](https://github.com/lijeffreytli)
