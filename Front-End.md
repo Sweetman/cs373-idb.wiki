@@ -1,5 +1,4 @@
-
-Design Goals
+#Design Goals
 
 Researching into the makings behind League of Legends, we found some inspiring things. 
 First notable thing was the artwork, design, and mood of the Champions. League of Legends has a interesting design scheme. All the champions are very unique, and differ from other MMO (Massively Multiplayer Online) games in that they are not just fierce, strong savages. Instead, League of Legends has a range from bad-ass monsters to painstakingly adorable creatures. There are so many resources for fan made wallpapers, icons, and banners. The challenge now is to figure out a way to utilize these resources outside of our database. 
