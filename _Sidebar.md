@@ -10,6 +10,7 @@
  4. [RESTful API] (https://github.com/Sweetman/cs373-idb/wiki/RESTful-API)
 * [Our API](https://github.com/Sweetman/cs373-idb/wiki/RESTful-API#our-api)
  5. [Data Scraping](https://github.com/Sweetman/cs373-idb/wiki/Data-Scraping)
+* [RIOT API](https://github.com/Sweetman/cs373-idb/wiki/Data-Scraping#riot-api)
  6. [Front End] (https://github.com/Sweetman/cs373-idb/wiki/Front-End)
 * [Design Goals & Inspiration](https://github.com/Sweetman/cs373-idb/wiki/Front-End/#design-goals--inspiration)
  7. [Web Server](https://github.com/Sweetman/cs373-idb/wiki/Web-Server)
