@@ -24,11 +24,3 @@ In lieu of the time we had on working on the front end of this project we used a
 > **Instant** is a 3 pages theme created specially for freelancers wanting to showcase their work with a nice and minimal style. Comes with an index/portfolio page, an about page and a project page. Easy to configure. Got your portfolio page in minutes.
 
 This description does not exactly describe our intents for the website, but it was a great bare bones template that worked with our splash page needs. What attracted us most to this layout is the clear navigation bar, which doesn't detract from our splash, and the flow of the generic users 'portfolio items'. The intent of this project is to create tables and columns with our data, but from a design perspective it would have been neat to arrange the data in a sorted way similar to the structure of the 'portfolios'.
-
-###Pages
-The three pages we implemented are Champions, Abilities, and Items. 
-**Champions**
-Included on this page, (maybe in a later implementation than this wiki commit) are a plethora of League of Legends images. Every Champion has a default image, images of their skins, and a wallpaper splash. All of these images were retrieved from [ddragon.leagueoflegends](http://ddragon.leagueoflegends.com/tool/) .
-**Abilities**
-
-**Items**
