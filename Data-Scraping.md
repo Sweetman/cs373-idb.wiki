@@ -1,6 +1,7 @@
 #RIOT API
 
-The majority of our data was pulled directly from the [RIOT API](https://developer.riotgames.com/). It's through this API key that we were able to access the vast majority of the League of Legend data necessary in creating our web application. The RIOT API implements RESTful web service, allowing us to simply execute HTTP GET commands to gain access to a set of resources/data. Simply by changing the URL encodings and query parameters, we were able to access specific sets of information for Champions, Abilities, and Items. The full API reference can be found [here](https://developer.riotgames.com/api/methods) and provides an over-abundant number of examples and sample queries, along with their associated outputs making data scraping a rather simple, but tedious process.
+The majority of our data was pulled directly from the [RIOT API](https://developer.riotgames.com/). In order to obtain and API key, it required creating a League of Legends account and simply logging into the developer web application. After obtaining this API key, we were able to access the vast majority of the League of Legend data necessary in creating our web application. 
+The RIOT API implements RESTful web service, allowing us to simply execute HTTP GET commands to gain access to a set of resources/data. Simply by changing the URL encodings and query parameters, we were able to access specific sets of information for Champions, Abilities, and Items. The full API reference can be found [here](https://developer.riotgames.com/api/methods) and provides an over-abundant number of examples and sample queries, along with their associated outputs making data scraping a rather simple, but tedious process.
 
 **Figure ?? - Setting Query Parameters**
 
