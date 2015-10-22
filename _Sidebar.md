@@ -14,3 +14,5 @@
 * [Namecheap](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#namecheap)
 * [Rackspace](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#rackspace)
  7. [Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing)
+ * [Mocking](https://github.com/Sweetman/cs373-idb/wiki/Testing#mocking)
+ * [Functional Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing#functional-testing)
