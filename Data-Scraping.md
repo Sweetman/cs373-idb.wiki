@@ -17,4 +17,4 @@ By having the GUI displayed above in Figure ?? generate samples of our web reque
 **Figure ?? - Response Body**
 
 ![Response Body](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445503262/lol_response_body.png)
-By understanding the GUI and how the REST calls were made, we were able to generate a simple program to data scrape the website based off the champion, ability, and item ids that we needed. For each of the HTTP GET calls that were made to the RIOT API, we received a JSON resource that was stored temporarily and parsed (the key-value pairs were determined and stored into our PostgreSQL database)
+By understanding the GUI and how the REST calls were made, we were able to generate a simple program to data scrape the website based off the champion, ability, and item ids that we needed. For each of the HTTP GET calls that were made to the RIOT API, we received a JSON resource that was stored temporarily and parsed (the key-value pairs were determined and stored into our PostgreSQL database).
