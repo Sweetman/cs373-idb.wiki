@@ -1,1 +1,19 @@
 #RIOT API
+
+The majority of our data was pulled directly from the [RIOT API](https://developer.riotgames.com/). It's through this API key that we were able to access the vast majority of the League of Legend data necessary in creating our web application. The RIOT API implements RESTful web service, allowing us to simply execute HTTP GET commands to gain access to a set of resources/data. Simply by changing the URL encodings and query parameters, we were able to access specific sets of information for Champions, Abilities, and Items. The full API reference can be found [here](https://developer.riotgames.com/api/methods) and provides an over-abundant number of examples and sample queries, along with their associated outputs making data scraping a rather simple, but tedious process.
+
+**Figure ?? - Setting Query Parameters**
+
+![Query Parameters](http://res.cloudinary.com/dx4at2j5f/image/upload/c_scale,w_588/v1445503262/lol_query_param.png)
+
+The RIOT API provides an interactive GUI that makes testing and experimenting with their data relatively easy. The biggest set-back is understanding what parameters to set if you're unfamiliar with the data set and what it requires to make the query. However, overall, the GUI provides a super interactive means of obtaining data and served as the starting point of developing our web-scraper. 
+
+**Figure ?? - Acquiring Request URL**
+
+![Request URL](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445503262/lol_request.png)
+By having the GUI displayed above in Figure ?? generate samples of our web requests, it made data scraping relatively simple and easy to work with. 
+
+**Figure ?? - Response Body**
+
+![Response Body](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445503262/lol_response_body.png)
+By understanding the GUI and how the REST calls were made, we were able to generate a simple program to data scrape the website based off the champion, ability, and item ids. For each of the HTTP GET calls that were made to the RIOT API, we were returned a JSON resource that was stored temporarily, parsed, and they key-value pairs were determined and stored into our PostgreSQL database.
