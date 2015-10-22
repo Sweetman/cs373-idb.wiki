@@ -1,4 +1,4 @@
-# Design Goals
+# Design Goals & Inspiration
 
 After doing quite a bit of researching into the makings and the creation of League of Legends, we discovered some pretty inspiring things. The first notable thing was simply the artwork, design, and the mood of the Champions. League of Legends offers an interesting design scheme that’s almost unparalleled with any other MOBA or MMO. All the champions are unique and offer a personality that many people can relate to, ranging from painstakingly adorable creatures to bad-asses. There’s a variety of resources and fan made wallpapers, icons, and banners that continue to expand upon the game. The challenge now, is to figure out a way to utilize these out resources and incorporate them into our own web application.
 
