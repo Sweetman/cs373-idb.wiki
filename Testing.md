@@ -2,16 +2,16 @@
 Our unit tests test the functionality of our RESTful API and ensures its validity and correctness. They can be found [here](https://github.com/Sweetman/cs373-idb/blob/master/idb/tests.py). However, it should be noted that our the tests will not work until Phase 2, when the database information and the RESTful API have been successfully integrated. 
 
 **Coverage3:** 
-[Coverage3](https://pypi.python.org/pypi/coverage/3.7.1) is a Python package that measures code coverage and determines which lines within our code are executable and which lines have actually been executed. By running Coverage with our tests, we can effectively determine their quality and how 'good' the tests really are.
+[Coverage3](https://pypi.python.org/pypi/coverage/3.7.1) is a Python package that measures code coverage and determines which lines within our code are executable and which lines have actually been executed. By running Coverage with our tests, we can effectively determine their quality and how 'good' they really are.
 
 **Figure ?? - Sample Unit Test 1**
 
 ![Sample Unit Test](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445466405/lol_sample_unit_test.png)
 
 **Mock Objects:**
-Using mock objects is an important method of unit testing code. A mock object essentially substitutes for a real object and mimics its behavior in controlled ways. In many respects, these objects allow us to test different scenarios and "know" what's supposed to happen during the course of the test and indicate the differences between the actual results and the expectations.
+Using mock objects is an important method of unit testing code. A mock object essentially substitutes for a real object and mimics its behavior in a controlled way. In many respects, these objects allow us to test different scenarios without having to worry about the intricacies, implementations or details about the actual object and provide a means of testing the differences between actual results and our expectations. 
 
-In this case, we've used a mock response object to mimic the actual response of an HTTP GET request and comparing the our expectations with the actual results.
+In this case, we've used a mock response object to mimic the actual response of an HTTP GET request and can compare the actual results with our expectations.
 
 **Figure ?? - Sample Unit Test 2**
 
