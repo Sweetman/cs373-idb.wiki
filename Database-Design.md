@@ -68,7 +68,7 @@ A Champion’s abilities are a unique characteristic of each champion that separ
 
 ### Item
 **Description:**
-As the game progresses, players acquire currency in the form of gold and can spend it on power items to improve the champion’s performance. Each item provides a unique bonus such as faster movement, improved damaged, increased durability, reduced ability cooldowns. There’s a 1:M relationship between Champion:Item respectively, as each player can purchase/obtain multiple items for their champion during the course of a game.
+As the game progresses, players acquire currency in the form of gold and can spend it on powerful items to improve the champion’s performance. Each item provides a unique bonus such as faster movement, improved damage, increased durability, reduced ability cooldowns. There’s a 1:M relationship between Champion:Item respectively, as each player can purchase/obtain multiple items for their champion during the course of a game.
 
 **Attributes:**
 * **item_name** 
