@@ -5,3 +5,4 @@ The first step in creating a web application is simply purchasing a website doma
 ## Rackspace
 Rackspace, in short, has been quite the trouble to work with. Throughout the middle of our development between Phase 1 and Phase 2, our server was pretty much wiped clean due to a "mandatory" power cycle. ![Rackspace Power Cycle](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445999927/rackspace_power_cycle.png) These cycles appear to be routine with Rackspace, but unfortunately we were given no notice in advance. 
 
+Create a server 
