@@ -17,7 +17,7 @@ A Champion possesses a number of abilities.
 Throughout the course of a game, a Summoner can purchase many items for his/her champion.
 
 ## Oracle Data Model 
-**Figure #. Oracle Logical Model**
+**Figure 6. Oracle Logical Model**
 
 ![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445403625/league_model.png)
 
