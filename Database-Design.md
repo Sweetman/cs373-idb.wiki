@@ -1,5 +1,5 @@
 # Data Models
-We've utilized three major entities within our data model: Champion, Ability, and Item. Sub-entities include: Champion_Skin, Champion_Passive, Champion_Info, Champion_Tag, Item_State, Item_Gold, Item_Tag which will not be discussed in detail here. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. We've implemented the following relationships between each of these three major entities given their justifications.
+We've utilized three major entities within our data model: Champion, Summoners, and Featured Games. Sub-entities include: Champion_Abilities. Not that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. We've implemented the following relationships between each of these three major entities given their justifications.
 
 **Figure X. Simplified UML Class Diagram**
 
@@ -8,13 +8,17 @@ We've utilized three major entities within our data model: Champion, Ability, an
 **Figure X. Complete UML Class Diagram**
 ![UML Data Model 2](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446077986/HardCarryWiki/hard_carry_complete_uml.png)
 
-Figure 4 and 5 both provide UML samples of our data model. These models provide a simplified means of understanding our data set by illustrating the associations, multiplicity, and the relationships between each entity found within our data model. Figure 4 shows a simplified model of our data set, accentuating the main entities: Champion, Ability, and Item. From these data models, we can clearly observe the following relationships:
+Figure X and X both provide UML samples of our data model. These models provide a simplified means of understanding our data set by illustrating the associations, multiplicity, and the relationships between each entity found within our data model. Figure X shows a simplified model of our data set, accentuating the main entities: Champion, Summoner, and Featured Game. From these data models, we can clearly observe the following relationships:
 
-**Champion:Ability (1:M)**
-A Champion possesses a number of abilities.
+**Champion:Summoner (M:M)**
+--TODO--
 
-**Champion:Item (1:M)**
-Throughout the course of a game, a Summoner can purchase many items for his/her champion.
+**Champion:Featured Game (M:M)**
+--TODO--
+
+**Summoner:Featured Game (M:M)**
+--TODO--
+
 
 ## Oracle Data Model 
 **Figure 6. Oracle Logical Model**
@@ -23,7 +27,7 @@ Throughout the course of a game, a Summoner can purchase many items for his/her 
 
 ### Champion
 **Description:**
-A champion is a person or being that has been summoned to wage battle in the League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends, all of them bringing their own unique set of abilities, traits and characteristics. They're fighting styles and attributes dictate their use and role in the Fields of Justice.
+A champion is a person or being that has been summoned to wage battle in the League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends, all of them bringing their own unique set of abilities, traits and characteristics. Their fighting styles and attributes dictate their use and role in the Fields of Justice.
 
 **Attributes:** 
 * **name** 
@@ -50,7 +54,7 @@ A champion is a person or being that has been summoned to wage battle in the Lea
 
 ### Ability
 **Description:**
-A Champion’s abilities are a unique characteristic of each champion that separates them apart from the other champions. Its abilities can be characterized as Basic, Passive, and Ultimate which can determine the style or role a champion plays on a team in the Fields of Justice. Every champion has at least five unique abilities, four of which are learned throughout the course of the battle and requires leveling the champion to acquire/spending ability points, one of which is an innate passive ability that can't be leveled. There’s a 1:M relationship between Champion:Ability, as each champion possesses multiple abilities.
+--TODO--
 
 **Attributes:**
 * **description** 
