@@ -22,4 +22,4 @@ By understanding the GUI and how the REST calls were made, we were able to gener
 **Figure X - Automated Bash Scripts**
 ![Bash Scripts](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446101558/HardCarryWiki/bash_script.png)
 
-Since the "Featured Games" were displayed in intervals of one hour, we wrote some pretty simple bash scripts to run on a local server and simply make an HTTP GET request infinitely at one hour intervals. The data was stored in a generic text file and later parsed to produce a JSON which was parsed through an ETL and sent directly to our database.
+Since the "Featured Games" were displayed in intervals of one hour, we wrote some pretty simple bash scripts to run on a local server and simply make an HTTP GET request infinitely at one hour intervals. The data was stored in a generic text file and later parsed to produce a JSON, which was parsed through an ETL and sent directly to our database.
