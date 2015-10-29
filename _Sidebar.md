@@ -14,7 +14,6 @@
  6. [Front End] (https://github.com/Sweetman/cs373-idb/wiki/Front-End)
 * [Design Goals & Inspiration](https://github.com/Sweetman/cs373-idb/wiki/Front-End/#design-goals--inspiration)
  7. [Web Server](https://github.com/Sweetman/cs373-idb/wiki/Web-Server)
-* [Namecheap](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#namecheap)
 * [Rackspace](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#rackspace)
  8. [Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing)
 * [Mocking](https://github.com/Sweetman/cs373-idb/wiki/Testing#mocking)
