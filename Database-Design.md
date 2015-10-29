@@ -1,13 +1,13 @@
 # Data Models
 We've utilized three major entities within our data model: Champion, Ability, and Item. Sub-entities include: Champion_Skin, Champion_Passive, Champion_Info, Champion_Tag, Item_State, Item_Gold, Item_Tag which will not be discussed in detail here. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. We've implemented the following relationships between each of these three major entities given their justifications.
 
-**Figure 4. Simplified UML Class Diagram**
-http://yuml.me/edit/0b8ab716
+**Figure X. Simplified UML Class Diagram**
 
-![UML Data Model 1](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445291615/yuml_data_model.png)
+![UML Data Model 1](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446077986/HardCarryWiki/hard_carry_simplified_uml.png)
 
-**Figure 5. Complete UML Class Diagram**
-![UML Data Model 2](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445404406/lol_uml.png)
+**Figure X. Complete UML Class Diagram**
+![UML Data Model 2](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446077986/HardCarryWiki/hard_carry_complete_uml.png)
+
 Figure 4 and 5 both provide UML samples of our data model. These models provide a simplified means of understanding our data set by illustrating the associations, multiplicity, and the relationships between each entity found within our data model. Figure 4 shows a simplified model of our data set, accentuating the main entities: Champion, Ability, and Item. From these data models, we can clearly observe the following relationships:
 
 **Champion:Ability (1:M)**
@@ -19,7 +19,7 @@ Throughout the course of a game, a Summoner can purchase many items for his/her 
 ## Oracle Data Model 
 **Figure 6. Oracle Logical Model**
 
-![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445403625/league_model.png)
+![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446077986/HardCarryWiki/hard_carry_data_model.png)
 
 ### Champion
 **Description:**
