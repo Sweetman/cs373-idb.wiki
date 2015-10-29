@@ -36,3 +36,4 @@
 * Extra
     * [Data Dragon](http://ddragon.leagueoflegends.com/tool/)
     * [Solomid](http://www.solomid.net/)
+    * [Cloudinary](http://cloudinary.com/)
