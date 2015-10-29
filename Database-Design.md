@@ -26,20 +26,14 @@ Figure X and X both provide UML samples of our data model. These models provide 
 **Description:**
 A champion is a person or being that has been summoned to wage battle in the League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends, all of them bringing their own unique set of abilities, traits and characteristics. Their fighting styles and attributes dictate their use and role in the Fields of Justice.
 
-**Attributes:** 
-
-
 ### Featured Games
 **Description:**
-League of Legends displays a set of 5 featured games every hour. These appear to be a randomly selected set of games that can host a variety of different game types including custom games, matched/ranked games, or tutorial games which emphasizes the nature of the League of Legends community as well as its casual, entertainment appeal.
+The League of Legends main webpage displays a set of 5 "featured games" per hour. These appear to be a randomly selected set of games that hosts a variety of different game types including: custom games, matched/ranked games, or tutorial games. The nature of this featured set of games accentuates the E-sports nature of the game.
 
-**Attributes:**
 
 ### Summoners
 **Description:**
-A player in League of Legends takes on the role of a summoner who can select and possesses the power to bring forth a Champion into battle in the Fields of Justice. A Summoner also possesses a unique set of abilities, skills, runes, and masteries that can significantly impact individual gameplay.
-
-**Attributes:**
+A player in League of Legends takes on the role of a summoner who can select and possess the power to bring forth a Champion into battle in the Fields of Justice. A Summoner also possesses a unique set of abilities, skills, runes, and masteries that can significantly impact individual gameplay. However, these unique characteristics are not the main focus of our web-application and thus are not present in our data models.
 
 # PostgreSQL
 For our database backend, we've decided to use PostgreSQL. In many respects, PostgreSQL is very similar to an Oracle database such as in performance and database structure/architecture. Despite having constructed our data models using [Oracle Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html), we were able to easily translate these and replicate them into our Postgres database due to their inherent similarities. The major key difference that we found is the following: PostgreSQL allows for server-side scripting and user-defined functions and supports many advanced data types, many of which are not-supported in an Oracle database.
