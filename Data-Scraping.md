@@ -1,6 +1,6 @@
 #RIOT API
 
-The majority of our data was pulled directly from the [RIOT API](https://developer.riotgames.com/). In order to obtain and API key, it required creating a League of Legends account and simply logging into the developer web application. After obtaining this API key, we were able to access the vast majority of the League of Legend data necessary in creating our web application. 
+The majority of our data was pulled directly from the [RIOT API](https://developer.riotgames.com/). In order to obtain the API key, it required creating a League of Legends account and simply logging into the developer web application. After obtaining this API key, we were able to access the vast majority of the League of Legends data necessary in creating our web application. 
 The RIOT API implements a RESTful web service, allowing us to simply execute HTTP GET commands to gain access to a set of resources/data. Simply by changing the URL encodings and query parameters, we were able to access specific sets of information for Champions, Abilities, and Items. The full API reference can be found [here](https://developer.riotgames.com/api/methods) and provides numerous examples and sample queries, along with their associated outputs, making data scraping a rather simple but tedious process.
 
 **Figure 7 - Setting Query Parameters**
@@ -18,3 +18,8 @@ By having the GUI displayed above in Figure ?? generate samples of our web reque
 
 ![Response Body](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445503262/lol_response_body.png)
 By understanding the GUI and how the REST calls were made, we were able to generate a simple program to data scrape the website based off the champion, ability, and item ids that we needed. For each of the HTTP GET calls that were made to the RIOT API, we received a JSON resource that was stored temporarily and parsed (the key-value pairs were determined and stored into our PostgreSQL database).
+
+**Figure 10 - Automated Bash Scripts**
+![Bash Scripts](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446101558/HardCarryWiki/bash_script.png)
+
+Since the "Featured Games" were displayed in intervals of one hour, we wrote some pretty simple bash scripts to run on a local server and simply make an HTTP GET request infinitely at one hour intervals. The data was stored in a generic text file and later parsed to produce a JSON which was parsed through an ETL and sent directly to our database.
