@@ -21,8 +21,7 @@ Confused about what tools you need to start setting up your own web-application?
     * [Namecheap](https://nc.me/): "The Best Domain Name Registrar when it comes to Customer Service."
     * [Rackspace](http://www.rackspace.com/): "Rackspace, the #1 managed cloud company, helps businesses tap the power of cloud computing without the challenge and expense of managing complex IT infrastructure and application platforms on their own."
 * Testing & Continuous Integration
-    * [Travis CI](https://travis-ci.org/): "Test and Deploy with Confidence. Easily sync your GitHub projects with Travis CI and you'll be testing your code in minutes!"
+    * [Travis CI](https://travis-ci.org/): This is a continuous distributed integration service that easily syncs with GitHub projects. Continuous integration is an important industry, development practice that requires developers to integrate throughout the course of a project's lifecycle. Each commit/check-in is verified by an automated build (generally specified by a makefile), which allows teams to detect/fix problems early.
 * Extra
-    * [Data Dragon](http://ddragon.leagueoflegends.com/tool/): "Data Dragon, a web service that is meant to centralize League of Legends game data."
+    * [Data Dragon](http://ddragon.leagueoflegends.com/tool/): This is a simple web service that centralizes all of the League of Legends game data. Here you can find a complete .zip file for the game which includes all of visuals (skins, icons, splash images) along with all of the data in the form of a JSON.
     * [Cloudinary](http://cloudinary.com/): This cloud platform makes image hosting easier than ever. It provides the capability to manipulate the images within the cloud with a simple change in the image's query parameters and allows user-specifications to the image's URL (compared to other image-hosting providers such as [imgur](http://imgur.com/), which appends a hash to the url).
-
