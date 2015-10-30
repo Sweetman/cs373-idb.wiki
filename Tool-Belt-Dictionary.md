@@ -6,19 +6,19 @@ Confused about what tools you need to start setting up your own web-application?
     * [Riot Games](https://developer.riotgames.com/): This site provides a way for the League of Legends developer community with direct and immediate access to in-game data in a secure and reliable way. It provides an easy-to-use API with automated HTTP request generation and sample input/output that facilitates the data-harvesting/collecting process.
 * Collaboration:
     * [Slack](https://slack.com/): Slack serves as means of bringing all your communication together into a single place. Slack integrations let you automatically pull information and activity from all of the outside tools including: Trello, GitHub, BitBucket, DropBox, etc. This seamless integration provides a means of facilitating communication amongst the team and increases the overall efficiency and productivity of a team. 
-    * [Github](https://github.com/): "GitHub is where people build software. More than 11 million people use GitHub to discover, fork, and contribute to over 28 million projects."
+    * [Github](https://github.com/): GitHub is where people build software. More than 11 million people use GitHub to discover, fork, and contribute to over 28 million projects.
     * [Trello](https://trello.com/): This web application is an "infinitely flexible" activity tracker and can serve as a replacement for GitHub issues. Its simple UI takes extreme programming to an entirely new level and increases the overall velocity of development by providing the overall picture to the issues all the way down to the minute details.
 * Database:
-    * [PostgreSQL](http://www.postgresql.org/): "PostgreSQL, the world's most advanced open source database."
+    * [PostgreSQL](http://www.postgresql.org/): PostgreSQL is the world's most advanced open source database. It provides a lot of the functionality of a typical Oracle database but allows for client-side scripting and advanced data manipulation.
 * Frontend:
-    * [AngularJS](https://angularjs.org/): "AngularJS is what HTML would have been, had it been designed for building web-apps."
-    * [Bootstrap](http://getbootstrap.com/): "Bootstrap, a sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development."
-    * [Flask](http://flask.pocoo.org/): "A lightweight Python web framework based on Werkzeug and Jinja 2."
+    * [AngularJS](https://angularjs.org/): AngularJS is what HTML would have been, had it been designed for building web-apps.
+    * [Bootstrap](http://getbootstrap.com/): Bootstrap is a sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development. With Bootstrap, you can build for a single platform and it'll magically adapt to others, whether it's a tablet, a mobile device, or web application.
+    * [Flask](http://flask.pocoo.org/): A lightweight Python web framework.
 * Data Modeling:
-    * [Oracle SQL Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html): "Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and simplifies data modeling tasks. Using Oracle SQL Developer Data Modeler users can create, browse and edit, logical, relational, physical, multi-dimensional, and data type models. The Data Modeler provides forward and reverse engineering capabilities and supports collaborative development through integrated source code control. The Data Modeler can be used in both traditional and in Cloud environments."
-    * [yUML](http://yuml.me/): "Generate UML diagrams online"
+    * [Oracle SQL Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html): This free graphical tool enhances productivity and simplifies data modeling task, whether its generating a logical or relational model. Users can create, browse, and edit, physical, multi-dimensional, and data type models. It's forward and reverse engineering capabilities allows configuring and creating an Oracle database in a matter of minutes.
+    * [yUML](http://yuml.me/): A simple UML drawing tool.
 * Server & Hosting:
-    * [Namecheap](https://nc.me/): "The Best Domain Name Registrar when it comes to Customer Service."
+    * [Namecheap](https://nc.me/): This is a simple domain registration website that comes with customer service. It's simple UI makes purchasing domains easy and configuring an IP can be done in less than three clicks.
     * [Rackspace](http://www.rackspace.com/): "Rackspace, the #1 managed cloud company, helps businesses tap the power of cloud computing without the challenge and expense of managing complex IT infrastructure and application platforms on their own."
 * Testing & Continuous Integration
     * [Travis CI](https://travis-ci.org/): This is a continuous distributed integration service that easily syncs with GitHub projects. Continuous integration is an important industry, development practice that requires developers to integrate throughout the course of a project's lifecycle. Each commit/check-in is verified by an automated build (generally specified by a makefile), which allows teams to detect/fix problems early.
