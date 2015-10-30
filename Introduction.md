@@ -27,6 +27,4 @@ Figure 3 is the perfect representation of what most of us have experienced at le
 Ideally, our web application will be geared towards players of all skill levels. By providing general and specific data for all champions as well as their usage by the community of players (both at a casual and professional level), we're able to focus on the most important aspects of the game while tailoring to the dynamism of a billion dollar E-Sports gaming industry.
 
 * **All League-Of-Legends Fans:**
-One of the most attractive aspects of League of Legend stems from its visual and social appeal. A lot of the forums and wikis fail to provide these aspects, therefore our web application will be geared towards informing and teaching beginners the basics of the champions as well as introducing the story behind the champions through their skins/splash images, lore, as well as their details statistics within the game.
-
-
+One of the most attractive aspects of League of Legends stems from its visual and social appeal. Many of the forums and wikis fail to provide these aspects, therefore our web application will be centered arounds informing and teaching beginners the basics of each champion as well as introducing the story behind them through their skins/splash images, lore, and detailed statistics within the game.
