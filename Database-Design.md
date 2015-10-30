@@ -1,5 +1,5 @@
 # Data Models
-We've utilized three major entities within our data model: Champion, Summoners, and Featured Games with a single sub-entity, Champion_abilities. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. We've implemented the following relationships between each of these three major entities given their justifications.
+We've utilized three major entities within our data model: Champion, Summoner, and Featured Game with a single sub-entity, Champion_abilities. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. 
 
 **Figure X. Simplified UML Class Diagram**
 
@@ -18,17 +18,17 @@ Figure X and X both provide UML samples of our data model. These models provide 
 
 
 ## Oracle Data Model 
-**Figure 6. Oracle Logical Model**
+**Figure X. Oracle Logical Model**
 
 ![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446174575/HardCarryWiki/DataModel.png)
 
 ### Champion
 **Description:**
-A champion is a person or being that has been summoned to wage battle in the League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends, all of them bringing their own unique set of abilities, traits and characteristics. Their fighting styles and attributes dictate their use and role in the Fields of Justice.
+A champion is a person or being that has been summoned to wage battle in the League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends, each bringing their own unique set of abilities, traits and characteristics. Their fighting styles and attributes dictate their use and role in the Fields of Justice.
 
 ### Featured Games
 **Description:**
-The League of Legends main webpage displays a set of 5 "featured games" per hour. These appear to be a randomly selected set of games that hosts a variety of different game types including: custom games, matched/ranked games, or tutorial games. The nature of this featured set of games accentuates the E-sports nature of the game.
+The League of Legends main webpage displays a set of 5 "featured games" per hour. These appear to be a randomly selected set of games that hosts a variety of different game types including: custom games, matched/ranked games, or tutorial games. The nature of this featured set of games accentuates the E-sports nature of the game and thus serves as a main entity within our data model.
 
 
 ### Summoners
