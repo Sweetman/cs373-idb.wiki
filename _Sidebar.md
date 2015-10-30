@@ -1,5 +1,5 @@
  1. [Home](https://github.com/Sweetman/cs373-tbsa/wiki)
- 2. [Tools and Environment](https://github.com/Sweetman/cs373-idb/wiki/Tools-and-Environment)
+ 2. [Tool Belt Dictionary](https://github.com/Sweetman/cs373-idb/wiki/Tool-Belt-Dictionary)
  3. [Introduction](https://github.com/Sweetman/cs373-tbsa/wiki/Introduction)
 * [League Of Legends](https://github.com/Sweetman/cs373-idb/wiki/Introduction#league-of-legends)
 * [Problem(s) and Purpose](https://github.com/Sweetman/cs373-idb/wiki/Introduction#problems-and-purpose)
