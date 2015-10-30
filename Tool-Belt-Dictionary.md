@@ -2,7 +2,7 @@ Confused about what tools you need to start setting up your own web-application?
 
 ### Tools Used:
 * API:
-    * [Apiary](https://apiary.io/): Apiary provides the ability to write your own API within minutes. You can share it immediately with your team or your customers and provides a means to mock out your API without having to write a single line of code. "Coding can wait until you know what your developers really need."
+    * [Apiary](https://apiary.io/): Apiary provides the ability to write your own API within minutes. You can share it immediately with your team or your customers and it allows you to mock out your API without having to write a single line of code. "Coding can wait until you know what your developers really need."
     * [Riot Games](https://developer.riotgames.com/): This site provides a way for the League of Legends developer community with direct and immediate access to in-game data in a secure and reliable way. It provides an easy-to-use API with automated HTTP request generation and sample input/output that facilitates the data-harvesting/collecting process.
 * Collaboration:
     * [Slack](https://slack.com/): Slack serves as means of bringing all your communication together into a single place. Slack integrations let you automatically pull information and activity from all of the outside tools including: Trello, GitHub, BitBucket, DropBox, etc. This seamless integration provides a means of facilitating communication amongst the team and increases the overall efficiency and productivity of a team. 
@@ -19,7 +19,7 @@ Confused about what tools you need to start setting up your own web-application?
     * [yUML](http://yuml.me/): A simple UML drawing tool.
 * Server & Hosting:
     * [Namecheap](https://nc.me/): This is a simple domain registration website that comes with customer service. It's simple UI makes purchasing domains easy and configuring an IP can be done in less than three clicks.
-    * [Rackspace](http://www.rackspace.com/): "Rackspace, the #1 managed cloud company, helps businesses tap the power of cloud computing without the challenge and expense of managing complex IT infrastructure and application platforms on their own."
+    * [Rackspace](http://www.rackspace.com/): Rackspace is one of the most advanced managed cloud company that helps businesses tap into the power of cloud computing without the challenge and expenses involved in managing a complex IT infrastructure. With Rackspace Cloud Control Panel, you can create and manage your servers all in a single application.
 * Testing & Continuous Integration
     * [Travis CI](https://travis-ci.org/): This is a continuous distributed integration service that easily syncs with GitHub projects. Continuous integration is an important industry, development practice that requires developers to integrate throughout the course of a project's lifecycle. Each commit/check-in is verified by an automated build (generally specified by a makefile), which allows teams to detect/fix problems early.
 * Extra
