@@ -7,7 +7,7 @@ Confused about what tools you need to start setting up your own web-application?
 * Collaboration:
     * [Slack](https://slack.com/): Slack serves as means of bringing all your communication together into a single place. Slack integrations let you automatically pull information and activity from all of the outside tools including: Trello, GitHub, BitBucket, DropBox, etc. This seamless integration provides a means of facilitating communication amongst the team and increases the overall efficiency and productivity of a team. 
     * [Github](https://github.com/): "GitHub is where people build software. More than 11 million people use GitHub to discover, fork, and contribute to over 28 million projects."
-    * [Trello](https://trello.com/): "Infinitely flexible. Incredibly easy to use. Great mobile apps. It's free. Trello keeps track of everything, from the big picture to the minute details."
+    * [Trello](https://trello.com/): This web application is an "infinitely flexible" activity tracker and can serve as a replacement for GitHub issues. Its simple UI takes extreme programming to an entirely new level and increases the overall velocity of development by providing the overall picture to the issues all the way down to the minute details.
 * Database:
     * [PostgreSQL](http://www.postgresql.org/): "PostgreSQL, the world's most advanced open source database."
 * Frontend:
