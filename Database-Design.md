@@ -20,7 +20,7 @@ Figure X and X both provide UML samples of our data model. These models provide 
 ## Oracle Data Model 
 **Figure 6. Oracle Logical Model**
 
-![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446077986/HardCarryWiki/hard_carry_data_model.png)
+![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446174575/HardCarryWiki/DataModel.png)
 
 ### Champion
 **Description:**
