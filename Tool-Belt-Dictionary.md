@@ -2,10 +2,10 @@ Confused about what tools you need to start setting up your own web-application?
 
 ### Tools Used:
 * API:
-    * [Apiary](https://apiary.io/): "Write an API in 30 minutes. Share it with your teammates or customers. Let them use the API mock to take your API for a spin--without writing any code. Iterate, rinse & repeat. Coding can wait until you know what your developers really need."
-    * [Riot Games](https://developer.riotgames.com/): "With this site we hope to provide the League of Legends developer community with access to game data in a secure and reliable way. This is just part of our ongoing effort to respond to players' and developers' requests for data."
+    * [Apiary](https://apiary.io/): Apiary provides the ability to write your own API within minutes. You can share it immediately with your team or your customers and provides a means to mock out your API without having to write a single line of code. "Coding can wait until you know what your developers really need."
+    * [Riot Games](https://developer.riotgames.com/): This site provides a way for the League of Legends developer community with direct and immediate access to in-game data in a secure and reliable way. It provides an easy-to-use API with automated HTTP request generation and sample input/output that facilitates the data-harvesting/collecting process.
 * Collaboration:
-    * [Slack](https://slack.com/): "Slack brings all your communication together in one place. It's a real-time messaging, archiving and search for modern teams."
+    * [Slack](https://slack.com/): Slack serves as means of bringing all your communication together into a single place. Slack integrations let you automatically pull information and activity from all of the outside tools including: Trello, GitHub, BitBucket, DropBox, etc. This seamless integration provides a means of facilitating communication amongst the team and increases the overall efficiency and productivity of a team. 
     * [Github](https://github.com/): "GitHub is where people build software. More than 11 million people use GitHub to discover, fork, and contribute to over 28 million projects."
     * [Trello](https://trello.com/): "Infinitely flexible. Incredibly easy to use. Great mobile apps. It's free. Trello keeps track of everything, from the big picture to the minute details."
 * Database:
