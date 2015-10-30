@@ -24,5 +24,5 @@ Confused about what tools you need to start setting up your own web-application?
     * [Travis CI](https://travis-ci.org/): "Test and Deploy with Confidence. Easily sync your GitHub projects with Travis CI and you'll be testing your code in minutes!"
 * Extra
     * [Data Dragon](http://ddragon.leagueoflegends.com/tool/): "Data Dragon, a web service that is meant to centralize League of Legends game data."
-    * [Cloudinary](http://cloudinary.com/): "Seamlessly manage your website's images in the cloud - image upload, cloud storage, image manipulation, image API and fast CDN."
+    * [Cloudinary](http://cloudinary.com/): This cloud platform makes image hosting easier than ever. It provides the capability to manipulate the images within the cloud with a simple change in the image's query parameters and allows user-specifications to the image's URL (compared to other image-hosting providers such as [imgur](http://imgur.com/), which appends a hash to the url).
 
