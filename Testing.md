@@ -4,7 +4,7 @@ Our unit tests test the functionality of our RESTful API and ensures its validit
 
 ###Mocking
 
-**Figure X - Sample Unit Test 1**
+**Figure 12 - Sample Unit Test 1**
 
 ![Sample Unit Test](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445466405/lol_sample_unit_test.png)
 
@@ -15,7 +15,7 @@ In this case, we've used a mock response object to mimic the actual response of 
 
 ###Functional Testing
 
-**Figure X - Sample Unit Test 2**
+**Figure 13 - Sample Unit Test 2**
 
 ![Sample Unit Test 2](http://res.cloudinary.com/dx4at2j5f/image/upload/v1445466582/league_unit_test_2.png)
 
