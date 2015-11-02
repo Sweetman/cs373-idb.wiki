@@ -1,14 +1,14 @@
 # Data Models
 We've utilized three major entities within our data model: Champion, Summoner, and Featured Game with a single sub-entity, Champion_abilities. Note that these entities and their attributes are subject to change as we transition from phase to phase and will be updated accordingly. 
 
-**Figure X. Simplified UML Class Diagram**
+**Figure 4. Simplified UML Class Diagram**
 
 ![UML Data Model 1](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446077986/HardCarryWiki/hard_carry_simplified_uml.png)
 
-**Figure X. Complete UML Class Diagram**
+**Figure 5. Complete UML Class Diagram**
 ![UML Data Model 2](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446077986/HardCarryWiki/hard_carry_complete_uml.png)
 
-Figure X and X both provide UML samples of our data model. These models provide a simplified means of understanding our data set by illustrating the associations, multiplicity, and the relationships between each entity found within our data model. Figure X shows a simplified model of our data set, accentuating the main entities: Champion, Summoner, and Featured Game. From these data models, we can clearly observe the following relationships:
+Figure 4 and 5 both provide UML samples of our data model. These models provide a simplified means of understanding our data set by illustrating the associations, multiplicity, and the relationships between each entity found within our data model. Figure X shows a simplified model of our data set, accentuating the main entities: Champion, Summoner, and Featured Game. From these data models, we can clearly observe the following relationships:
 
 **Champion:Summoner (M:M):** Throughout the course of a game, a champion can be chosen by multiple summoners. (Here, we will not distinguish between casual and ranked gameplay, in which duplicate champions are not allowed in ranked matches). Multiple summoners can choose multiple champions.
 
@@ -18,7 +18,7 @@ Figure X and X both provide UML samples of our data model. These models provide 
 
 
 ## Oracle Data Model 
-**Figure X. Oracle Logical Model**
+**Figure 6. Oracle Logical Model**
 
 ![Oracle Logical Model](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446174575/HardCarryWiki/DataModel.png)
 
