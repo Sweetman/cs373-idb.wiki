@@ -8,7 +8,7 @@ After doing quite a bit of researching into the makings and the creation of Leag
 ###Our Inspiration
 The second notable feature was [Dev Blog: The Design Values of League of Legends](http://na.leagueoflegends.com/en/news/game-updates/features/dev-blog-design-values-league-legends). This developer blog talks about their efforts to be more user-oriented/friendly. Some of the themes addressed included: mystery, meaningful choices, counter-play, team-play, clarity, and evolution. Riot’s goals for this game was loyalty; an inherent desire to serve its ever-growing fan-base. In our design, we attempt to capture that same feeling by using an element of mystery. This was our inspiration for using a darker theme and arranging our content outside the normal norms and conventions. The challenge, from a UX and UI perspective was being able to incorporate these themes and still provide the ease and fluidity of a modern, well-designed web application.
 
-**Figure ?? - Splash Page**
+**Figure 11 - Splash Page**
 ![Splash Image](http://res.cloudinary.com/dt00l9fzb/image/upload/c_scale,w_700/v1445467527/splash-rec-img.png)
 
 
