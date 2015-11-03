@@ -15,6 +15,7 @@
  7. [Front End] (https://github.com/Sweetman/cs373-idb/wiki/Front-End)
 * [Design Goals & Inspiration](https://github.com/Sweetman/cs373-idb/wiki/Front-End/#design-goals--inspiration)
  8. [Web Server](https://github.com/Sweetman/cs373-idb/wiki/Web-Server)
+* [Getting Started](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#getting-started)
  9. [Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing)
 * [Mocking](https://github.com/Sweetman/cs373-idb/wiki/Testing#mocking)
 * [Functional Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing#functional-testing)
