@@ -23,7 +23,7 @@ Abilities are sub-attributes of Champions. These are the special spells that are
 * **List all Abilities:**
 `/api/abilities/ [GET]` This request will return a list of all Abilities in the database.
 
-* **Retrieve an Ability by name:**
+* **Retrieve an Ability by ID:**
 `/api/abilities/{ability_id} [GET]` This request will return information for an individual Ability identified by its ID. If there is no Ability with the specified ID, the response will return a '404 Not Found' error.
 
 ## Summoners
@@ -41,5 +41,5 @@ Featured games are a randomly selected set of games sponsored on the League of L
 * **List all Featured Games:**
 `/api/featured-games/ [GET]` This request will return a list of all Featured Games in the database.
 
-* **Retrieve a Featured Game by name:**
+* **Retrieve a Featured Game by ID:**
 `/api/featured-games/{gameId} [GET]` This request will return information for an individual Featured Game identified by its ID. If there is no Featured Game with the specified name, the response will return a '404 Not Found' error.
