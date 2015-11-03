@@ -21,4 +21,4 @@ Setting up Nginx and Gunicorn was relatively painless. The steps we implemented 
 After you've completed setting up your Rackspace server and configuring Nginx/Gunicorn correctly, you can set up your domain name using Namecheap. Simply copy the IP address of your Rackspace server which can be found here:
 ![Rackspace IP address](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446102993/HardCarryWiki/Rackspace.png). Take this IP address and follow these steps [here](https://www.namecheap.com/support/knowledgebase/article.aspx/1162/46/how-can-i-point-my-domain-name-to-my-home-servers-ip) to allow your IP address to be re-directed to your new domain name.
 
-## Step 4 - Profit
+## Step 5 - Profit!
