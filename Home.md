@@ -24,7 +24,6 @@
     * [AngularJS](https://angularjs.org/)
     * [Bootstrap](http://getbootstrap.com/)
     * [Flask](http://flask.pocoo.org/)
-    * [jQuery](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=jquery)
 * Data Modeling:
     * [Oracle SQL Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html)
     * [yUML](http://yuml.me/)
