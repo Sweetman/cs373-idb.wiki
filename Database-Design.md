@@ -28,7 +28,7 @@ Figure 4 and 5 both provide UML samples of our data model. These models provide 
 A champion is a person or being that has been summoned to wage battle in League of Legends on the Fields of Justice. They are the player-controlled characters in League of Legends, each bringing their own unique set of abilities, traits and characteristics. Their fighting styles and attributes dictate their uses and roles within a game.
 
 **Attributes:**
-* **id (integer):** The assigned id of the champion, arbitrarily assigned by our database.
+* **id (integer):** The assigned ID of the champion, arbitrarily assigned by our database.
 * **name (string):** The name of the champion.
 * **allytips (array):** An array of tips. These tips are used for champions that are on the given champion's team and provide helpful guidelines as how to work together most effectively/efficiently.
 * **enemytips (array):** An array of tips. These tips are used for enemies of this champion and describe methods of countering this given champion.
@@ -72,27 +72,27 @@ A champion is a person or being that has been summoned to wage battle in League 
 The League of Legends main webpage displays a set of 5 "featured games" per hour. These appear to be a randomly selected set of games that hosts a variety of different game types including: custom games, matched/ranked games, or tutorial games. The nature of this featured set accentuates the E-sports nature of the game and thus serves as a main entity within our data model.
 
 **Attributes:**
-* **id (integer):** The assigned id of the featured game, arbitrarily assigned by our database.
-* **gameId (long):** The assigned id of the featured game, arbitrarily assigned by the RIOT API.
-* **gameLength (long):** The total length of the game.
-* **gameMode (string):** The mode/type of the game such as: casual, competitive, ranked, custom, etc.
-* **gameStartTime (long):** The starting time of the game.
-* **gameType (string):**
-* **mapId (string):**
+* **id (integer):** The assigned ID of the featured game, arbitrarily assigned by our database.
+* **gameId (long):** The assigned ID of the featured game, arbitrarily assigned by the RIOT API.
+* **gameLength (long):** The total length of the game, amount of time in seconds that has passed since the game started.
+* **gameMode (string):** The game mode (Legal values: CLASSIC, ODIN, ARAM, TUTORIAL, ONEFORALL, ASCENSION, FIRSTBLOOD, KINGPORO)
+* **gameStartTime (long):** The game start time represented in epoch milliseconds
+* **gameType (string):** The game type (Legal values: CUSTOM_GAME, MATCHED_GAME, TUTORIAL_GAME)
+* **mapId (string):** The ID of the map
 
 ### Summoners
 **Description:**
 A player in League of Legends takes on the role of a summoner who can select and possess the power to bring forth a Champion into battle in the Fields of Justice. A Summoner also possesses a unique set of abilities, skills, runes, and masteries that can significantly impact individual gameplay. However, these unique characteristics are not the main focus of our web-application and thus are not present in our data models.
 
 **Attributes:**
-* **id (integer):**
-* **summonerId (integer):**
-* **name (string):**
-* **profileIconId (integer):**
-* **summonerLevel (long):**
-* **bot (boolean):**
-* **championId (long):**
-* **teamId (long):**
+* **id (integer):** The assigned ID of the summoner, arbitrarily assigned by our database.
+* **summonerId (integer):** The assigned ID of the summoner, arbitrarily assigned by the RIOT API.
+* **name (string):** The summoner's name.
+* **profileIconId (integer):** The ID of the summoner icon associated with the summoner. This will be used in pulling the image out of our image cloud.
+* **summonerLevel (long):** The summoner's level associated with the summoner.
+* **bot (boolean):** A boolean flag, determining whether the player/summoner was a bot or not.
+* **championId (long):** The ID of the champion played by this summoner within a particular featured game.
+* **teamId (long):** The team ID of the summoner, indicating the participant/summoner's team.
 
 # PostgreSQL
 For our database backend, we've decided to use PostgreSQL. In many respects, PostgreSQL is very similar to an Oracle database such as in performance and database structure/architecture. Despite having constructed our data models using [Oracle Data Modeler](http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html), we were able to easily translate these and replicate them into our Postgres database due to their inherent similarities. The major key difference that we found is the following: PostgreSQL allows for server-side scripting and user-defined functions and supports many advanced data types, many of which are not-supported in an Oracle database. Because PostgreSQL is an open-source database, there's an inherent need by the development community to expand on the capacity and capabilities of the database with other extensions, toolkits, frameworks, sequences (SQLAlchemy), etc.
