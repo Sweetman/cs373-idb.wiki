@@ -15,7 +15,7 @@ The first step in creating a web application is simply purchasing a website doma
 
 ## Step 3 - Nginx/Gunicorn
 Setting up Nginx and Gunicorn was relatively painless for the most part. The steps we implemented can be found [here](https://realpython.com/blog/python/kickstarting-flask-on-ubuntu-setup-and-deployment/). Make sure to follow Parts 1 and 2 line-by-line in order to set up all of the different libraries, frameworks, and your environment correctly on your Rackspace server. Once you've set this up correctly and have run the following command: 
-`gunicorn app:app -b localhost:8000`, you'll be able to see your web application running on your localhost:8000 port. At this point, you can be certain that you've set up Nginx and Gunicorn correctly.
+`gunicorn app:app -b localhost:8000`, you'll be able to see your web application running on your `localhost:8000` port. At this point, you can be certain that you've set up Nginx and Gunicorn correctly.
 
 Now you can go ahead and clone your repo into your Rackspace server and configure the file paths according to your file-directory structure. Follow the steps once again from the top and code in your file paths.
 
