@@ -9,7 +9,9 @@ After doing quite a bit of researching into the makings and the creation of Leag
 The second notable feature was [Dev Blog: The Design Values of League of Legends](http://na.leagueoflegends.com/en/news/game-updates/features/dev-blog-design-values-league-legends). This developer blog talks about their efforts to be more user-oriented/friendly. Some of the themes addressed included: mystery, meaningful choices, counter-play, team-play, clarity, and evolution. Riot’s goals for this game was loyalty; an inherent desire to serve its ever-growing fan-base. In our design, we attempt to capture that same feeling by using an element of mystery. This was our inspiration for using a darker theme and arranging our content outside the norms and conventions. The challenge, from a UX and UI perspective was being able to incorporate these themes and still provide the ease and fluidity of a modern, well-designed web application.
 
 ## Phase 1 - BlackTie Template
-In lieu of the time we had on working on the front end of this project we used a layout template from [blacktie](http://blacktie.co/). The theme we chose to build on was **Instant – Personal Portfolio Theme**
+In lieu of the time we had on working on the front end of this project we used a layout template from [BlackTie](http://blacktie.co/). The theme we chose to build on was [**Instant – Personal Portfolio Theme**](http://blacktie.co/2014/05/instant-personal-portfolio-theme/)
+
+![BlackTie](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446707476/HardCarryWiki/Black_Tie_Theme.png)
 
 > **Instant – Personal Portfolio Theme**
 > Theme Information
@@ -19,7 +21,10 @@ In lieu of the time we had on working on the front end of this project we used a
 This description does not exactly describe our intents for the website, but it's a great bare bones template that worked with our splash page needs. What attracted us most to this layout is the clear navigation bar, which doesn't detract from our splash, and the flow of the generic users 'portfolio items'. The intent of this project is to create tables and columns with our data, but from a design perspective it would have been neat to arrange the data in a sorted way similar to the structure of the 'portfolios'.
 
 ## Phase 2 - HTML5 Up! Template
-During our transition from Phase 1 to Phase 2 of development, we encountered a series of issues with the initial template that were difficult to resolve (bootstrap specific issues i.e floating headers, design conflicts, etc), forcing us to select a new template for Phase 2. [HTML5 UP](http://html5up.net/) offers a variety and selection of different unique, modern bootstrap templates. The most difficult part was simply deciding which template served our needs the best and would easily reflect/display our data set. Ultimately, we decided on using the [Solid State](http://html5up.net/solid-state) template.
+
+![Solid State](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446707476/HardCarryWiki/Solid_State_Theme.png)
+
+During our transition from Phase 1 to Phase 2 of development, we encountered a series of issues with the initial template (BlackTie) that were difficult to resolve (bootstrap specific issues i.e floating headers, design conflicts, etc), forcing us to select a new template for Phase 2. [HTML5 UP](http://html5up.net/) offers a variety and selection of different unique, modern bootstrap templates. The most difficult part was simply deciding which template served our needs the best and would easily reflect/display our data set. Ultimately, we decided on using the [Solid State](http://html5up.net/solid-state) template.
 
 ###Our Tools/Resources
 Many of the images that we've utilized within our web application are selectively chosen by the League Of Legends fanbase at [DeviantArt](http://www.deviantart.com/). The customizations, filters, and changes made to these images were done using [Adobe Photoshop CC](http://www.adobe.com/products/photoshop.html?sdid=KKQIN&kw=semgeneric&ttsrccat=sem-ww-di-ps-brand&skwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&s_kwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&ef_id=ViLC6QAAAZt6cQ8a:20151022041704:s) and brushes also found at DeviantArt.
