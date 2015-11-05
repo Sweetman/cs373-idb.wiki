@@ -1,5 +1,3 @@
-![hardcarry.me](http://res.cloudinary.com/dt00l9fzb/image/upload/v1445502291/hardcarry-icon.png)
-
 # Design Goals & Inspiration
 
 ###Visual Appeal
@@ -28,3 +26,5 @@ During our transition from Phase 1 to Phase 2 of development, we encountered a s
 
 ###Our Tools/Resources
 Many of the images that we've utilized within our web application are selectively chosen by the League Of Legends fanbase at [DeviantArt](http://www.deviantart.com/). The customizations, filters, and changes made to these images were done using [Adobe Photoshop CC](http://www.adobe.com/products/photoshop.html?sdid=KKQIN&kw=semgeneric&ttsrccat=sem-ww-di-ps-brand&skwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&s_kwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&ef_id=ViLC6QAAAZt6cQ8a:20151022041704:s) and brushes also found at DeviantArt.
+
+![hardcarry.me](http://res.cloudinary.com/dt00l9fzb/image/upload/v1445502291/hardcarry-icon.png)
