@@ -11,41 +11,41 @@ Scrum is a framework and an agile methodology that can be applied and utilized d
 Below is a subset of the stories we've written/created during the course of our development cycle:
 
 **1. Implement search capability**
-   * Estimate: 
+   * Estimate: 5 hours
+   * Actual: 
+
+**2. Refine the data models**
+   * Estimate: 2 hours
    * Actual:
 
-**2. **
-   * Estimate: 
+**3. Create new data-crawlers/web-scrapers for recent games and summoner stats**
+   * Estimate: 3 hours
+   * Actual: 
+
+**4. Create association table to keep track of summoner, champ pairs in a game**
+   * Estimate: 1 hour
+   * Actual: 
+
+**5. Create a 10 minute presentation**
+   * Estimate: 2 hours
    * Actual:
 
-**3. **
-   * Estimate: 
-   * Actual:
+**6. Implement the other group's API on a separate page within the web-application**
+   * Estimate: 5 hours
+   * Actual: 
 
-**4. **
-   * Estimate: 
-   * Actual:
+**7. Implement a map to pin-point data obtained from the Nobel Peace Prize API**
+   * Estimate: 10 hours
+   * Actual: 
 
-**5. **
-   * Estimate: 
-   * Actual:
+**8. Create a critique of our website including: what we did well, what we learned, what we could do better, and what puzzles us**
+   * Estimate: 30 minutes
+   * Actual: 30 minutes
 
-**6. **
-   * Estimate: 
-   * Actual:
+**9. Create a critique of another group's website including: what they did well, what we learned from their website, what they could do better, and what puzzles us about their website**
+   * Estimate: 30 minutes
+   * Actual: 30 minutes
 
-**7. **
-   * Estimate: 
-   * Actual:
-
-**8. **
-   * Estimate: 
-   * Actual:
-
-**9. **
-   * Estimate: 
-   * Actual:
-
-**10. **
-   * Estimate: 
+**10. Revamp the front-end to reflect the design changes we're making to the data models**
+   * Estimate: 5 hours
    * Actual:
