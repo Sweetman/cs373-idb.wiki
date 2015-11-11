@@ -8,7 +8,7 @@ Scrum is a framework and an agile methodology that can be applied and utilized d
 # PlanIT Poker
 [PlanIT Poker](http://www.planitpoker.com/board/#/rooms) is a light-weight planning, poker app that allows Agile project teams estimate projects easily. This web application provides a number of different development methodologies including Fibonacci, Sequential, Scrum, etc. For our development purposes, we've decided to implement or create a "Room" where we've utilized the Scrum methodology for the purpose of familiarizing ourselves with this framework of development and better understanding real-time, industry practices.
 
-Below is a subset of the stories we've written/created during the course of our development cycle:
+Below is a subset of the stories we've written/created during the course of our development cycle including the average scrum/vote rating:
 
 **1. Implement search capability**
    * Estimate Time: 
