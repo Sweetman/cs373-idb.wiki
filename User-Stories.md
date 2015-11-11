@@ -13,49 +13,49 @@ Below is a subset of the stories we've written/created during the course of our 
 **1. Implement search capability**
    * Estimate Time: 
    * Actual Time: 
-   * Average Votes: 
+   * Average Votes: 5
 
 **2. Refine the data models**
    * Estimate: 
    * Actual:
-   * Average Votes:
+   * Average Votes: 2
 
 **3. Create new data-crawlers/web-scrapers for recent games and summoner stats**
    * Estimate: 
    * Actual: 
-   * Average Votes:
+   * Average Votes: 4
 
-**4. Create association table to keep track of summoner, champ pairs in a game**
+**4. Create association table to keep track of summoner, champion pairs in a game**
    * Estimate: 
    * Actual: 
-   * Average Votes:
+   * Average Votes: 2
 
 **5. Create a 10 minute presentation**
    * Estimate: 
    * Actual:
-   * Average Votes:
+   * Average Votes: 3
 
 **6. Implement the other group's API on a separate page within the web-application**
    * Estimate: 
    * Actual: 
-   * Average Votes:
+   * Average Votes: 3
 
 **7. Implement a map to pin-point data obtained from the Nobel Peace Prize API**
    * Estimate: 
    * Actual: 
-   * Average Votes:
+   * Average Votes: 3
 
 **8. Create a critique of our website including: what we did well, what we learned, what we could do better, and what puzzles us**
    * Estimate: 
    * Actual: 
-   * Average Votes:
+   * Average Votes: 1
 
 **9. Create a critique of another group's website including: what they did well, what we learned from their website, what they could do better, and what puzzles us about their website**
    * Estimate: 
    * Actual: 
-   * Average Votes:
+   * Average Votes: 1
 
 **10. Revamp the front-end to reflect the design changes we're making to the data models**
    * Estimate: 
    * Actual:
-   * Average Votes:
+   * Average Votes: 5
