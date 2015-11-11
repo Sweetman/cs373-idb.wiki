@@ -10,3 +10,42 @@ PlanIT Poker is a light-weight planning, poker app that allows Agile project tea
 
 Below is a subset of the stories we've written/created during the course of our development cycle:
 
+**1. Implement search capability**
+   * Estimate: 
+   * Actual:
+
+**2. **
+   * Estimate: 
+   * Actual:
+
+**3. **
+   * Estimate: 
+   * Actual:
+
+**4. **
+   * Estimate: 
+   * Actual:
+
+**5. **
+   * Estimate: 
+   * Actual:
+
+**6. **
+   * Estimate: 
+   * Actual:
+
+**7. **
+   * Estimate: 
+   * Actual:
+
+**8. **
+   * Estimate: 
+   * Actual:
+
+**9. **
+   * Estimate: 
+   * Actual:
+
+**10. **
+   * Estimate: 
+   * Actual:
