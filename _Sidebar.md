@@ -19,5 +19,5 @@
  9. [Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing)
 * [Mocking](https://github.com/Sweetman/cs373-idb/wiki/Testing#mocking)
 * [Functional Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing#functional-testing)
-10. [User Stories]()
+ 10. [User Stories]()
 * [PlanIT Poker]()
