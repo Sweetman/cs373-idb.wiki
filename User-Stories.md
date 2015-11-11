@@ -13,7 +13,7 @@ Below is a subset of the stories we've written/created during the course of our 
 **1. Implement search capability**
    * Estimate Time: 
    * Actual Time: 
-   * Average Votes:
+   * Average Votes: 
 
 **2. Refine the data models**
    * Estimate: 
