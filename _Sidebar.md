@@ -19,7 +19,7 @@
  9. [Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing)
 * [Mocking](https://github.com/Sweetman/cs373-idb/wiki/Testing#mocking)
 * [Functional Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing#functional-testing)
- 10. [Search Functionality](www.google.com)
+ 10. [Search Capability](www.google.com)
 * [Poop](www.google.com)
  11. [User Stories](https://github.com/Sweetman/cs373-idb/wiki/User-Stories)
 * [Scrum](https://github.com/Sweetman/cs373-idb/wiki/User-Stories#scrum)
