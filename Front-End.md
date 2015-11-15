@@ -31,7 +31,10 @@ League of Legends is a visual game that relies on the distinct nature and charac
 ### Twitter Feeds
 Twitter has a unique feature that allows developers/users to embed timelines and feeds into any web application. These [embedded timelines](https://dev.twitter.com/web/embedded-timelines) provided an easy way to isolate and embed multiple Tweets on a website in a compact, single-column view. It also provides the functionality to allow users to directly Tweet back or tap into any worldwide conversation around a topic, group, or user. We've utilized this resource to allow users to be updated with the latest Tweets from pro-gamers from the E-Sports community as well as the League Of Legends team directly.
 
-### Our Tools/Resources
+### YouTube videos
+Each League of Legends champions has their own "Champion Spotlight" video created by the RIOT team. By embedding each of these videos on their associated Champion's page, we can serve to better educate newer players and provide further understanding of how to play each Champion.
+
+## Our Tools/Resources
 Many of the images that we've utilized within our web application are selectively chosen by the League Of Legends fanbase at [DeviantArt](http://www.deviantart.com/). The customizations, filters, and changes made to these images were done using [Adobe Photoshop CC](http://www.adobe.com/products/photoshop.html?sdid=KKQIN&kw=semgeneric&ttsrccat=sem-ww-di-ps-brand&skwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&s_kwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&ef_id=ViLC6QAAAZt6cQ8a:20151022041704:s) and brushes also found at DeviantArt.
 
 ![hardcarry.me](http://res.cloudinary.com/dt00l9fzb/image/upload/v1445502291/hardcarry-icon.png)
