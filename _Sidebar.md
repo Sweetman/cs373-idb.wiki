@@ -26,3 +26,4 @@
  11. [User Stories](https://github.com/Sweetman/cs373-idb/wiki/User-Stories)
 * [Scrum](https://github.com/Sweetman/cs373-idb/wiki/User-Stories#scrum)
 * [PlanIT Poker](https://github.com/Sweetman/cs373-idb/wiki/User-Stories#planit-poker)
+ 12. [Fin](www.google.com)
