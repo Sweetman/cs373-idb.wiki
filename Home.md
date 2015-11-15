@@ -36,3 +36,6 @@
     * [Data Dragon](http://ddragon.leagueoflegends.com/tool/)
     * [Solomid](http://www.solomid.net/)
     * [Cloudinary](http://cloudinary.com/)
+* Media
+    * [Twitter](https://dev.twitter.com/web/embedded-timelines)
+    * [YouTube](https://www.youtube.com/user/RiotGamesInc)
