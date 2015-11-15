@@ -12,19 +12,19 @@ Below is a subset of the stories we've written/created during the course of our 
 
 **1. Implement search capability**
    * Estimate Time: 5 hours
-   * Assumptions: We had a basic understanding of potential ways of implementing the search functionality as provided by this link [here](http://antjanus.com/blog/tutorials/using-postgresql-as-a-search-engine/).
+   * Assumptions: We had a basic understanding of potential ways of implementing the search functionality as provided by this link [here](http://antjanus.com/blog/tutorials/using-postgresql-as-a-search-engine/). We're assuming that the search functionality is as simple as adding a SQL query with a "LIKE" clause.
    * Actual Time: 
    * Average Votes: 5
 
 **2. Refine the data models**
    * Estimate: 2 hours
-   * Assumptions: 
+   * Assumptions: Most of our data models are already created, now we're modifying it to account for data model changes and removing excess attributes that are un-needed.
    * Actual:
    * Average Votes: 2
 
 **3. Create new data-crawlers/web-scrapers for recent games and summoner stats**
    * Estimate: 4 hours
-   * Assumptions: 
+   * Assumptions: Based off of data model design changes and discussion, we'll have to create new scrapers for new entities. We're assuming that we can just base these designs off of our previous data-crawlers/scrapers.
    * Actual: 
    * Average Votes: 4
 
