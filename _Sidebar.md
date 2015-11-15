@@ -14,6 +14,7 @@
 * [RIOT API](https://github.com/Sweetman/cs373-idb/wiki/Data-Scraping#riot-api)
  7. [Front End] (https://github.com/Sweetman/cs373-idb/wiki/Front-End)
 * [Design Goals & Inspiration](https://github.com/Sweetman/cs373-idb/wiki/Front-End/#design-goals--inspiration)
+* [Be Design](www.google.com)
 * [Embedded Media](https://github.com/Sweetman/cs373-idb/wiki/Front-End#embedded-media)
  8. [Web Server](https://github.com/Sweetman/cs373-idb/wiki/Web-Server)
 * [Getting Started](https://github.com/Sweetman/cs373-idb/wiki/Web-Server#getting-started)
