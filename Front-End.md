@@ -6,8 +6,8 @@ After doing quite a bit of researching into the makings and the creation of Leag
 ###Our Inspiration
 The second notable feature was [Dev Blog: The Design Values of League of Legends](http://na.leagueoflegends.com/en/news/game-updates/features/dev-blog-design-values-league-legends). This developer blog talks about their efforts to be more user-oriented/friendly. Some of the themes addressed included: mystery, meaningful choices, counter-play, team-play, clarity, and evolution. Riot’s goals for this game was loyalty; an inherent desire to serve its ever-growing fan-base. In our design, we attempt to capture that same feeling by using an element of mystery. This was our inspiration for using a darker theme and arranging our content outside the norms and conventions. The challenge, from a UX and UI perspective was being able to incorporate these themes and still provide the ease and fluidity of a modern, well-designed web application.
 
-#[This is my design](https://www.youtube.com/watch?v=Qi6m_5yItcQ)
-## Phase 1 - BlackTie Template
+#[This is my design](https://www.youtube.com/watch?v=7JJKwd7TMpo)
+### Phase 1 - BlackTie Template
 In lieu of the time we had on working on the front end of this project we used a layout template from [BlackTie](http://blacktie.co/). The theme we chose to build on was [**Instant – Personal Portfolio Theme**](http://blacktie.co/2014/05/instant-personal-portfolio-theme/)
 
 ![BlackTie](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446707476/HardCarryWiki/Black_Tie_Theme.png)
@@ -19,7 +19,7 @@ In lieu of the time we had on working on the front end of this project we used a
 
 This description does not exactly describe our intents for the website, but it's a great bare bones template that worked with our splash page needs. What attracted us most to this layout is the clear navigation bar, which doesn't detract from our splash, and the flow of the generic users 'portfolio items'. The intent of this project is to create tables and columns with our data, but from a design perspective it would have been neat to arrange the data in a sorted way similar to the structure of the 'portfolios'.
 
-## Phase 2 - HTML5 Up! Template
+### Phase 2 - HTML5 Up! Template
 
 ![Solid State](http://res.cloudinary.com/dx4at2j5f/image/upload/v1446707476/HardCarryWiki/Solid_State_Theme.png)
 
@@ -28,12 +28,10 @@ During our transition from Phase 1 to Phase 2 of development, we encountered a s
 # Embedded Media
 League of Legends is a visual game that relies on the distinct nature and characteristics of each of its champions to attract games. Due to its international popularity as an E-Sports game, there's plenty of social-media and feeds that we can directly pull from and incorporate into our web application.
 
-## Twitter Feeds
+### Twitter Feeds
 Twitter has a unique feature that allows developers/users to embed timelines and feeds into any web application. These [embedded timelines](https://dev.twitter.com/web/embedded-timelines) provided an easy way to isolate and embed multiple Tweets on a website in a compact, single-column view. It also provides the functionality to allow users to directly Tweet back or tap into any worldwide conversation around a topic, group, or user. We've utilized this resource to allow users to be updated with the latest Tweets from pro-gamers from the E-Sports community as well as the League Of Legends team directly.
 
-
-
-###Our Tools/Resources
+### Our Tools/Resources
 Many of the images that we've utilized within our web application are selectively chosen by the League Of Legends fanbase at [DeviantArt](http://www.deviantart.com/). The customizations, filters, and changes made to these images were done using [Adobe Photoshop CC](http://www.adobe.com/products/photoshop.html?sdid=KKQIN&kw=semgeneric&ttsrccat=sem-ww-di-ps-brand&skwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&s_kwcid=AL!3085!3!75414088218!e!!g!!adobe%20photoshop%20cc&ef_id=ViLC6QAAAZt6cQ8a:20151022041704:s) and brushes also found at DeviantArt.
 
 ![hardcarry.me](http://res.cloudinary.com/dt00l9fzb/image/upload/v1445502291/hardcarry-icon.png)
