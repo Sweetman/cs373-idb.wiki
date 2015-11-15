@@ -30,42 +30,42 @@ Below is a subset of the stories we've written/created during the course of our 
 
 **4. Create association table to keep track of summoner, champion pairs in a game**
    * Estimate: 2 hours
-   * Assumptions: 
+   * Assumptions: Logically speaking, this shouldn't be too hard, but we're having issues with how to implement it. 
    * Actual: 
    * Average Votes: 2
 
 **5. Create a 10 minute presentation**
    * Estimate: 3 hours
-   * Assumptions: 
+   * Assumptions: How hard can a 10 minute presentation be?
    * Actual:
    * Average Votes: 3
 
 **6. Implement the other group's API on a separate page within the web-application**
    * Estimate: 3 hours
-   * Assumptions: 
+   * Assumptions: It seems like the other group's Nobel Peace Prize API was pretty well documented and created, so we figured we won't have to spend much time learning how to use it. Clint has a really good idea of how to implement it using a Map/graph sorta tool.
    * Actual: 
    * Average Votes: 3
 
 **7. Implement a map to pin-point data obtained from the Nobel Peace Prize API**
    * Estimate: 3 hours
-   * Assumptions: 
+   * Assumptions: Integrating this with the current web application is turning out to be more difficult than imagined. 
    * Actual: 
    * Average Votes: 3
 
 **8. Create a critique of our website including: what we did well, what we learned, what we could do better, and what puzzles us**
    * Estimate: 1 hour
-   * Assumptions: 
+   * Assumptions: Shouldn't be too difficult to do.
    * Actual: 
    * Average Votes: 1
 
 **9. Create a critique of another group's website including: what they did well, what we learned from their website, what they could do better, and what puzzles us about their website**
    * Estimate: 1 hour
-   * Assumptions: 
+   * Assumptions: Shouldn't be too difficult to do.
    * Actual: 
    * Average Votes: 1
 
 **10. Revamp the front-end to reflect the design changes we're making to the data models**
    * Estimate: 5 hours
-   * Assumptions: 
+   * Assumptions: Doing anything with front-end takes a long time. This will probably take longer than what we've estimated it to be.
    * Actual:
    * Average Votes: 5
