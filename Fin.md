@@ -5,7 +5,7 @@
 For anyone creating a web application, there's an infinite amount of resources you can utilize in facilitating the development process. From a higher level perspective, one of the biggest factors in creating a successful, resourceful web application is the reliability and richness of your external APIs. In our case, a lot of our hassle and turmoil stemmed directly from trying to piece together the RIOT API, which we felt was super jumbled and spotty. 
 
 ## Recommendations
-* **Find a rich API: ** Based off the web application that you're attempting to create, make sure you find a rich API that has all of the data that you're trying to utilize. Data in some APIs are generated based off of user-input which we highly recommend staying away from, simply because the better portion of users are generally unreliable. 
+* **Find a rich API:** Based off the web application that you're attempting to create, make sure you find a rich API that has all of the data that you're trying to utilize. Data in some APIs are generated based off of user-input which we highly recommend staying away from, simply because the better portion of users are generally unreliable. 
 * 
 *
 *
