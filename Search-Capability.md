@@ -20,7 +20,7 @@ One of the reasons we've chosen SQLAlchemy-Searchable over some of the other sea
 
 `query3 = search(query, 'Annie or Aatrox')` - using OR
 
-The following three lines/queries accentuate the simplicity of the search functionality and demonstrates its powerful, simple capabilities.
+The following three lines/queries accentuate the simplicity of the search functionality and demonstrates its simple, yet powerful capabilities.
 
 #Remarks
 As a team, we procrastinated and didn't set up the search functionality until the very end of the development phase simply because we simply couldn't find a framework/tool that integrated well with our backend. As mentioned above, we read up on the documentation and implementation for other tools such as Solr, Lucene and [SwiftType](https://swiftype.com/). In cases in which your application doesn't serve dynamic content, we'd highly recommend taking a look at SwiftType, a SaaS (Software as a Service) that data-crawls your entire website and creates a complete index of the site for searching.
