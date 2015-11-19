@@ -1,1 +1,12 @@
-asdf
+#SQLAlchemy-Searchable
+[SQLAlchemy-Searchable](https://sqlalchemy-searchable.readthedocs.org/en/latest/index.html) provides full-text search capabilities and functionality for SQLAlchemy models. However, it should be noted that this tool currently only supports PostgreSQL databases. Since our web application's backend is implemented using both SQLAlchemy and PostgreSQL, this tool was absolutely perfect for what we needed in order to implement a site-wide search.
+
+#Quick Start
+###Assumptions
+* **Assumption 1:** The focus of this section is to implement a search functionality, so the following instructions will be based on the assumption that you already have PostgreSQL and a database already set up. If not, you can find more instructions/tutorials on how to get started [here](http://www.techrepublic.com/blog/diy-it-guy/diy-a-postgresql-database-server-setup-anyone-can-handle/).
+* **Assumption 2:** The second assumption assumes that you're already familiar with SQLAlchemy. While it is relatively simple to pick up, it's important that you understand the basics and the mechanics of how it works. If not, then start familiarizing yourself with the basics [here](http://docs.sqlalchemy.org/en/rel_1_0/orm/tutorial.html). (I confess, the documentation is relatively dense, but it'll be worth it!)
+
+### Getting Started
+Now that we have the assumptions out of the way, you can start implementing your search functionality!
+
+Getting started with SQLAlchemy-Searchable was relatively painless and the steps for installation can be found [here](https://sqlalchemy-searchable.readthedocs.org/en/latest/installation.html). Afterwards, you can move onto the **QuickStart** section. I highly recommend going through each of the steps listed and understanding how the dummy table/example works so you can easily integrate these steps with your own web application.
