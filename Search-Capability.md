@@ -10,3 +10,14 @@
 Now that we have the assumptions out of the way, you can start implementing your search functionality!
 
 Getting started with SQLAlchemy-Searchable was relatively painless and the steps for installation can be found [here](https://sqlalchemy-searchable.readthedocs.org/en/latest/installation.html). Afterwards, you can move onto the **QuickStart** section. I highly recommend going through each of the steps listed and understanding how the dummy table/example works so you can easily integrate these steps with your own web application.
+
+###Logical Operations
+One of the reasons we've chosen SQLAlchemy-Searchable over some of the other searching frameworks out there (i.e. [Apache Solr](http://lucene.apache.org/solr/), [Apache Lucene](https://lucene.apache.org/core/)) stems strictly from its simplicity and ease of use. It provides a human-readable format for development and provides a relatively simple search query parser using logical operators including AND, OR, Negation, etc.
+
+`query = search(query, 'Aatrox')`
+
+`query2 = search(query, 'Annie and Aatrox')` - using AND
+
+`query3 = search(query, 'Annie or Aatrox')` - using OR
+
+The following three lines/queries accentuate the simplicity of the search functionality and demonstrates its powerful, simple capabilities.
