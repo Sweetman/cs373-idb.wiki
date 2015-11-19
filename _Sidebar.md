@@ -23,7 +23,7 @@
 * [Functional Testing](https://github.com/Sweetman/cs373-idb/wiki/Testing#functional-testing)
  10. [Search Capability](https://github.com/Sweetman/cs373-idb/wiki/Search-Capability)
 * [SQLAlchemy-Searchable](https://github.com/Sweetman/cs373-idb/wiki/Search-Capability#sqlalchemy-searchabley)
-* [Getting Started](https://github.com/Sweetman/cs373-idb/wiki/Search-Capability#sqlalchemy-searchable)
+* [Quick Start](https://github.com/Sweetman/cs373-idb/wiki/Search-Capability#quick-start)
  11. [User Stories](https://github.com/Sweetman/cs373-idb/wiki/User-Stories)
 * [Scrum](https://github.com/Sweetman/cs373-idb/wiki/User-Stories#scrum)
 * [PlanIT Poker](https://github.com/Sweetman/cs373-idb/wiki/User-Stories#planit-poker)
