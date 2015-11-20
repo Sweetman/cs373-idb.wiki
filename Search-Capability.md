@@ -24,5 +24,8 @@ One of the reasons we've chosen SQLAlchemy-Searchable over some of the other sea
 
 The following three lines/queries accentuate the simplicity of the search functionality and demonstrates its simple, yet powerful capabilities.
 
+###Front-End Integration
+SQLAlchemy-Searchable provides the capability of doing the back-end database queries, and assuming that you've created a REST API for your dataset, you can simply use your API to query out data based off the SQLAlchemy-Searchable results. Given that your API returns a JSON, the next step would simply be a matter of parsing the data and storing them in a table format or any other format that best fits your data set. 
+
 #Remarks
 As a team, we procrastinated and didn't set up the search functionality until the very end of the development phase simply because we simply couldn't find a framework/tool that integrated well with our backend. As mentioned above, we read up on the documentation and implementation for other tools such as Solr, Lucene and [SwiftType](https://swiftype.com/), the first two being relatively too complicated for what we wanted to do. In cases in which your application doesn't serve dynamic content, we'd highly recommend taking a look at SwiftType, a SaaS (Software as a Service) that data-crawls your entire website and creates a complete index of the site for searching.
